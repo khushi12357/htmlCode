@@ -1,0 +1,377 @@
+//hello world using method 
+public class Main {
+
+    public static void display(){ //method declaration (3rd)
+        System.out.println("hello world");//method definition (4th)
+        
+    }
+    public static void main(String[] args) { //(1st execution)
+        display();//method calling (2nd)
+        System.out.println("hey khushi"); //(5th)
+    }
+}
+
+//find square number using method(void)
+public class Main {
+
+    public static void square(int number) {
+        int result = number * number;
+        System.out.println(result);
+
+    }
+
+    public static void main(String[] args) {
+        int number = 56;
+        square(number); // argument 1 then parameter 1
+
+    }
+}
+
+//find square number using method (return)
+public class Main {
+
+    public static int square(int number) {
+        int result = number * number;
+        return result; 
+
+    }
+
+    public static void main(String[] args) {
+        int number = 56;
+        int result = square(number);
+        System.out.println(result);
+
+    }
+}
+
+//find square number using method (return) for object making
+ public class Main {
+    public static int square(int number) {
+        int result = number * number;
+        return result; 
+
+    }
+
+    public static void main(String[] args) {
+        //class name object name = new Main();
+        Main obj = new Main(); 
+        int number = 56;
+        int value = obj.square(number);
+        System.out.println(value);
+
+    }
+ }
+
+
+
+
+    
+
+//find square number using method (return) by scanner class / user input and return type integer 
+//scanner is a non static class so made object
+
+import java.util.Scanner;
+
+public class Main {
+
+    public static int square(int number) {
+        int result = number * number;
+        return result; 
+
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int number = sc.nextInt(); // making object for scanner class 
+        int result = square(number);
+        System.out.println(result);
+
+    }
+}
+
+
+//multiplication of 2 number using method for void
+public class Main {
+    public static void multiplication(int x ,int y ){
+        int multiply = x*y;
+        System.out.println(multiply);
+    }
+    
+    
+    
+    public static void main(String[] args) {
+        int x =45;
+        int y = 43;
+        multiplication(x,y);
+    }
+}
+
+//multiplication of 2 number using method for return
+public class Main {
+    public static int multiplication(int x ,int y ){
+        int multiply = x*y;
+        return multiply;
+    }
+    
+    
+    
+    public static void main(String[] args) {
+        int x =45;
+        int y = 43;
+        int multiply = multiplication(x,y);
+        System.out.println(multiply);
+    }
+}
+
+
+
+//multiplication of 2 number using method for return
+public class Main {
+    public static int multiplication(int x ,int y ){
+        int multiply = x*y;
+        return multiply;
+    }
+    
+    public static void multiplication(){
+        int x=5;
+        int y=9;
+        int multiply=x*y;
+    }
+    
+    public static void main(String[] args) {
+        int x =45;
+        int y = 43;
+        int multiply = multiplication(x,y);
+        System.out.println(multiply);
+        
+        }
+}
+
+
+
+//Even of a number using user input and return type is integer
+import java.util.Scanner;
+
+public class Main {
+
+    public static boolean isEven(int number) {
+        return number % 2 == 0;
+
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter a number");
+        int number = sc.nextInt();
+        boolean result = isEven(number);
+        if (result) {
+            System.out.println("It is Even");
+
+        } else {
+            System.out.println("It is odd");
+        }
+    }
+}
+
+
+//find palindrome number by method
+public class Main {
+    public static int palindrome (int number){
+         int reversed = 0;
+         for (int i = number; i!=0; i/=10) {
+            int digit = i%10;
+            reversed = reversed*10+digit;
+        }
+         return reversed;
+    }
+        
+    
+    public static void main(String[] args) {
+        int number = 121;
+        int result= palindrome(number);
+        System.out.println("the palindrome of " + number + " is " + result);
+
+        
+    }
+}
+
+
+//Even or Odd of a Number using user input and return type is boolean
+
+import java.util.Scanner;
+
+public class Main {
+
+    public static boolean isEven(int number){
+        return number%2==0;
+         
+    }
+
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter a Number: ");
+        int number=sc.nextInt();
+        boolean result=isEven(number); 
+        if (result) {
+            System.out.println("It is Even ");
+            
+        }else{
+            System.out.println("It is odd");
+        }
+        
+         
+    }
+}
+
+
+//Even or Odd of a Number using user input and return type is boolean
+
+
+import java.util.Scanner;
+
+public class Main {
+
+    public static boolean isEven(int number){
+        return number%2==0;
+         
+    }
+
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter a Number: ");
+        int number=sc.nextInt(); 
+        if (isEven(number)) {
+            System.out.println("It is Even ");
+            
+        }else{
+            System.out.println("It is odd");
+        }
+        
+         
+    }
+}
+
+//Even or Odd of a Number using user input and return type is boolean
+
+
+import java.util.Scanner;
+
+public class Main {
+
+    public static boolean isEven(int number){
+        if (number%2==0) {
+            return true;
+        }else{
+            return false;
+        }
+        //return number%2==0;
+         
+    }
+
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter a Number: ");
+        int number=sc.nextInt(); 
+        if (isEven(number)) {
+            System.out.println("It is Even ");
+            
+        }else{
+            System.out.println("It is odd");
+        }
+        
+         
+    }
+}
+
+
+//Square of a Number using user input and return type is integer
+
+import java.util.Scanner;
+
+public class Main {
+
+    public static boolean isEven(int number){
+        boolean isEven=true;
+        if (number%2==0) {
+            isEven=true;
+            return isEven;
+        }else{
+            isEven=false;
+            return isEven;
+        }
+        //return number%2==0;
+         
+    }
+
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter a Number: ");
+        int number=sc.nextInt(); 
+        if (isEven(number)) {
+            System.out.println("It is Even ");
+            
+        }else{
+            System.out.println("It is odd");
+        }
+        
+         
+    }
+}
+
+
+//Prime or not using Method
+
+public class Main {
+
+    public static boolean isPrime(int i) {
+        boolean isPrime = true;
+        for (int j = 2; j <= i / 2; j++) {
+            if (i % j == 0) {
+                isPrime = false;
+                break;
+
+            }
+        }
+
+        return isPrime;
+
+    }
+
+    public static void main(String[] args) {
+        int number = 7;
+        boolean isPrime = isPrime(number);
+        if (isPrime) {
+            System.out.print( number+ " is a prime number ");
+
+        }
+    }
+}
+
+
+//Multiplication of two numbers using Method
+
+public class Main {
+    public static int multiplication(int x,int y){
+        int multiply=x*y;
+        return multiply;
+
+    }
+
+    public static void multiplication(){
+        int x=5;
+        int y=9;
+        int multiply=x*y;
+        System.out.println(multiply);
+
+    }
+
+    public static void main(String[] args) {
+        int x=45;
+        int y=43;
+        int multiply=multiplication(x,y);
+        System.out.println(multiply);
+
+        multiplication();
+    }
+}
+

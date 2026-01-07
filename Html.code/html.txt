@@ -1,0 +1,530 @@
+comment tag <!--  --> (by using control + /)
+horizontal line - <hr> no worry to closed the tags 
+unordered list 
+<ul ke aandar type likh skate h >
+<ul type="disc","square","circle"
+ordered list 
+<ol type="1" start = "50" >
+start mtb kidhar se shuru krna hain 
+<dl></dl> defination list
+<dt> </dt> defination term (heading)
+<dd> term or heading defination data (stores data )</dd>
+<p> paragraph tag
+(blocck level element) : <p> </p>
+(inline tag ) : iframe,span,a
+for square <sup> tag
+for base subscript is used  <sub>
+html makes row vise table <table> 
+used tr tag for row 
+<tr> th and td rakh skkte hain </tr>
+<td> used for name marks class etc
+rowspan used for add of 2 rows rowspan=2 
+colspan used for add of 2 column colspan=4 (no accor to the need)
+&nbsp; used for space &#160;
+&it; used for greater sign (<) &#38;
+&gt; used for less sign (>) &#60;
+&amp; used for print &  &#38
+<!-- used label tag for chrome to understand output main koi differnce nhi ayya used most in java -->
+target file is a  httml code runner 
+source code mtb likhna html code
+
+
+single Tags
+~ it is also knwon as singular,stand alone,empty,unpaired,self closing,void elements
+~ no need to close 
+EG : <hr>,<br>,<img>,<input>,<mete>,<link>,<param>,<area>,<base>,<source>,<track>,<wbr>
+
+
+paried tags
+~ it is about range (ki idhar se idhar tk hain)
+~ it is called closing , container tag
+EG : 
+<html></html>
+<head></head>
+<title></title>
+<body></body>
+<p></p>
+<font>
+<div>
+<ol>
+<ul>
+<setion>
+<table>
+<form>
+
+
+
+
+inline tags
+only taking the line
+
+EG :
+<b>
+<big>
+<i>
+<small>
+<tt>
+<abbr>
+<acronym>
+<cite>
+<code>
+<dfn>
+<em>
+<kbd>
+<strong>
+<samp>
+<var>
+<a>
+<bdo>
+<br>
+<img>
+<map>
+<object>
+<q>
+<script>
+<span>
+<sub>
+<sup>
+<button>
+<input>
+<label>
+<slect>
+<textarea>
+<iframe>
+
+
+
+Block level tags 
+taking full length of the page
+
+<p>
+<h1><h2>.....
+<ol> <ul>
+<pre>
+<Address>
+<blockquote>
+<di>
+<div>
+<fieldset>
+<Form>
+<hr>
+<noscript>
+<table>
+<frameset>
+
+
+
+semantic tags
+understand the code by chrome/browser and user/engine 
+clearly Describe its meaning to both developer nd browser
+ it helps seo with logical connectivty with content  
+ <article>
+ <aside>
+ <header>
+ <footer>
+ <details>
+ <figcaption>
+<section>
+<figure>
+<main>
+<mark>
+<nav>
+<summary>
+<time>
+
+
+generic tag 
+used for normal purpose/ no special purpose nd grouping only
+EG : 
+<spam>
+<div>
+<hr>
+
+used lorem tag for adding more words in the code
+<p>lorem</p>
+
+<meta>
+
+give basic info about data like books index , include info about a document such as authorname creator data, copyright info etc 
+we make website related info by the used of meta tag 
+head section main likhte hain ise 
+ 2 types of imp attributes 
+ ~HTTP-EQUIV or Name
+ ~CONTENT
+
+<META HTTP-EQUIV="some name" CONTENT="some content">
+OR 
+<META NAME="some name" CONTENT="some content">
+
+// <META HTTP-EQUIV>
+ 
+<META HTTP-EQUIV="CONTENT-TYPE" CONTENT="text/html">
+<META HTTP-EQUIV="EXPIRES" CONTENT="May 1,2002 00:00:00 EST">
+<META HTTP-EQUIV="CACHE-CONTROL" CONTENT="no cache">//histpry not showing or don save in other phone
+<META HTTP-EQUIV="CONTENT-LANGUAGE" CONTENT="english">
+<META HTTP-EQUIV="REFRESH" CONTENT="5">
+<META HTTP-EQUIV="REFRESH" CONTENT="5;URL=new.html"> //file name
+
+
+// <META NAME>
+
+though  there are some fixed values for the NAME attibute,you can construct your own meta ags with it. Let's look at the imp values
+
+<META NAME="KEYWORD" CONTENT="movies.holywood.actors"> //moive link 
+<META NAME-="COPYRIGHT" CONTENT="2001,some company name"> 
+<META NAME="DESCRIPTION" CONTENT="Information oon the greatest movies ever"> 
+<META NAME-="AUTHOR" CONTENT="your name"> 
+<META NAME-="ROBOTS" CONTENT="NOINDEX,NOFOLLOW"> 
+
+
+
+//CSS
+desinging purpose se style atrribute bnaya 
+style
+text color change ~ style="color":red;
+font-size:40px;
+size badana 
+paddaing mtb inner space "text or div ke bich"
+div block level element hain
+
+jaha tag hain vahi css likhege toh inline css kehte hain
+1399 full screen size
+
+background-color:rgba(255, 255, 255, 0.381)
+0:0:0
+0:0:1 ~ 0:0:255
+0:1:01 ~ 0:
+
+hcl percentage main
+hexa #32999
+rgb 
+
+
+
+
+
+
+<html>
+
+<head>
+     <style>
+        #mainpart{height:1399px;width:1399px;background-color:green;padding:20px;position:absolute;left:0;top:0}
+    </style>
+</head>
+<body>
+
+    <div Id="mainpart">
+        <div style="height:2px;width:1300x;background-color:purple;padding:30px"></div>
+        <div style="height:4px;width:150px;background-color:red;padding:30px"></div>
+        <div style="height:4px;width:150px;background-color:blue;padding:30px;margin-bottom:10px"></div>
+
+
+    
+
+    
+</body>
+
+</html>
+
+by default html nd body height is 100 
+style used many times to used class 
+but id used 1 time purpose
+elment bhuhut h html main toh yeah selector ke though hum select krte h unhe
+<h1> hey india </h1>(hey india is element)
+one time used so used id selector nd tag selector 
+
+Selectors : to target elements
+
+id selector (#) : to select specific element within the page (only for one element)
+
+class selector (.) : to select mulltiple elements
+
+tag selector (tag name) : to select direct element
+
+universal selector (*) : cover  whole page to select all elements
+
+3 types of css :
+
+inline css : with tag
+internal css : in head tag
+external css : create html file 
+
+
+margin-top
+margin-right
+margin-left
+margin-bottom
+
+margin:100px #to set margin in all side of the elements 
+margin:100px 200px; #100px for top nd bottom nd 200px for right nd left
+margin:100px 200px 150px ; #top right left,bottom
+margin:100px 200px 150px 200px; #top , right, bottom,left
+
+box model :
+content,padding,border,margin
+
+
+//questions
+
+1 What is css?? (css beautify  the html code and design web page)
+2 Do we have any alternative of css ?(framework chkra ui , etc)
+3 How many way to we have apply css? (3 way id(#) , tag , class(.))
+class can be same but id should be unique (html css give no error on so many id used but javascript can error )
+4 how many way to apply style (3 ways inline style attribute (element)internal style elements (tag)external style file bna kr link krna )
+5 How to make a responsive website ?(media query min or max width provide)
+6 In how many ways you can  make your wabsite responsive?
+7 What is pixel perfection ?()
+8 Priorities of css / discuss the priority of applying css 
+ if link tag is outside the style tag nd if it is bottom side of the internal so external priority high 
+ if link tag is inside the body element main hain toh inline priority high 
+9 border padding margin (0) == inline tag
+10 border padding margin (eg : 10) == block tag(block element 0 v ho skta h )
+11 block tag main area show krta hain like eg (3120*3120)in inspect eg (blockquote)
+12 inline mai area auto show krta hain like eg (auto*auto)in inspect eg (span)
+block nd inline mai divide hain body
+
+teeno lagao toh v better hain 
+margin,padding or border main kon best hain for space?? if anyone is best then batao kyu best h 
+
+provide imp information or help the element bybthe help of attribute 
+* universal style
+when you try to apply CSS there are 2 ways to apply css item :
+*independent css :
+*depentent css : dc is that type of css where we used where particular css can apply  eg : flex:1; display:grid;
+~ different scale unit of css:
+% 1st most used 
+pixel(px) 2nd most used
+vw (viewport width)
+vh (viewport height)
+rem(box sizing) sabse bdi unit 
+em 
+ch 
+lh
+
+grid template column used for screen managing zoom krne pr overlap nhi krega 
+
+short hand : background: #0d0202 url("romcom.png") ;
+css gradient (for buttons nd color)
+when we apply background color in universal selector then it cant be change by the help of block or element 
+but we used color in universal selector but  it can be changed   
+we all know that inline style cant be overriden but in one case if we used (!important) it can be overriden
+content delevery network (cdn) help to load static data 
+
+//test:
+
+ Which HTML tag is used to group block-level elements? 
+<span>
+<section>
+<div>
+<group>
+ 
+Correct answer
+<div>
+ 
+  Which attribute is used to provide additional information about an HTML element?  
+value
+meta
+attribute
+title
+
+Correct answer
+title
+ 
+  Which HTML tag is used to display text in a fixed-width font?  
+<fixed>
+<code>
+<pre>
+<mono>
+
+Correct answer
+<pre>
+ 
+  Which HTML tag is used to create a hyperlink?  
+
+<link>
+<href>
+<a>
+<url>
+
+Correct answer
+<a>
+ 
+  Which HTML attribute is used to apply inline CSS styles?  
+
+class
+id
+style
+font
+ 
+Correct answer
+style
+ 
+  Which HTML element contains metadata about the document?  
+
+<body>
+<header>
+<head>
+<footer>
+
+Correct answer
+<head>
+ 
+  Which HTML tag is used to define important text?  
+
+<important>
+<strong>
+<b>
+<em>
+
+Correct answer
+<strong>
+ 
+  Which HTML tag is used to embed multimedia like audio and video?  
+
+<media>
+<object>
+<multimedia>
+<embed>
+
+Correct answer
+<embed>
+ 
+ 
+  Which HTML element is used to create a paragraph?  
+
+<para>
+<p> // 
+<pre>
+<text>
+ 
+  Which HTML tag is used to play audio content?  
+
+<sound>
+<audio>//
+<mp3>
+<voice>
+ 
+  Which HTML tag is used to display an image?  
+
+<pic>
+<img>//
+<image>
+<photo>
+ 
+  Which attribute is mandatory for the <img> tag?  
+
+href
+alt
+src//
+title
+ 
+  Which HTML tag is used to define emphasized text?  
+
+<italic>
+<i>
+<em>//
+<highlight>
+ 
+  Which HTML element is used to define the document title?  
+
+<meta>
+<head>
+<title>//
+<header>
+ 
+  Which tag is used to embed another webpage inside a webpage?  
+
+<embed> 
+<object>
+<iframe>
+<frame>
+
+Correct answer
+<iframe>
+ 
+  Which HTML element is a block-level element?  
+
+<span>
+<div>
+<a>
+<img>
+
+Correct answer
+<div>
+ 
+Which HTML element is used to define the largest heading?
+
+<h6>
+<heading>
+<h1>// 
+<head>
+ 
+  Which HTML element is an inline element?  
+
+<div>
+<p>
+<h1>
+<span>
+
+Correct answer
+<span>
+ 
+  Which attribute opens a link in a new tab?  
+
+href
+open
+target="_blank"
+rel
+ 
+Correct answer
+target="_blank"
+ 
+  Which HTML tag is used to play video files?  
+
+<media>
+<movie>
+<video>//
+<mp4>
+ 
+  Which HTML tag is used to draw a horizontal line?  
+
+<hr>//
+<br>
+<line>
+<border>
+ 
+  Which attribute specifies the destination of a link?  
+
+src
+href// 
+target
+action
+ 
+  Which HTML attribute provides alternate text for images?  
+
+title
+src
+alt//
+longdesc
+ 
+  Which HTML tag is used to insert a line break?  
+
+<break>
+<br>//
+<hr>
+<lb>
+
+
+display: flex;
+flex-direction: column;
+justify-content: center;
+text-align: center;
+yeah sav squence main hii hona chahiye  
+
+
+//git mai command hain or github main used krte h command krte or code push or pop krte hain 
+1st cmmd
+when creating new repo : git init
+2nd cmmd
+saari file pakad lega mtb sav save ho jayega or folder green ho jayega :git add .
+3rd cmmd

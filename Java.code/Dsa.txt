@@ -1,0 +1,1885 @@
+// Array
+
+//array print by scanner class 
+import java.util.Scanner;
+
+public class Main1 {
+
+
+    public static void main(String[] args) {
+        // aagr niche int nhi likhna hain toh idhar hi i ko declare kr do
+        int size,i;
+        Scanner sc=new Scanner(System.in);
+        System.out.println("enter size od arrray");
+        size=sc.nextInt();
+        int arr[]=new int[size];
+        // this for loop used for giving values
+        for ( i = 0; i < size; i++) {
+             arr[i]=sc.nextInt();
+        }
+        System.out.println("printed array elements");
+        for (i = 0; i < size; i++) {
+            System.out.println(arr[i] + " ");
+        }
+    }
+}
+
+
+
+//array method :
+import java.util.Arrays;
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        int arr[]={10,20,30,40};
+
+        System.out.println("astostring ()" + Arrays.toString(arr));
+        //yeah sirf 2D array  ke liye h 
+        //System.out.println("asdeeptostring()" + Arrays.deepToString(arr));
+        System.out.println("aslist ()" + Arrays.asList(arr));
+
+
+        //used for 2D array 
+        int arr1 [][]={{18,84},{16,78}};
+        System.out.println("astostring ()" + Arrays.toString(arr1));
+        System.out.println("asdeeptostring()" + Arrays.deepToString(arr1));
+        System.out.println("aslist ()" + Arrays.asList(arr1));
+
+        // it print only address if we used datatype as a integer
+        String arr2[]={"learn","code","decode"};
+        System.out.println("astostring ()" + Arrays.toString(arr2));
+        System.out.println("asdeeptostring()" + Arrays.deepToString(arr2));
+        System.out.println("aslist ()" + Arrays.asList(arr2));
+
+            
+
+
+    }
+}
+
+
+import java.util.Arrays;
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        int[] arr = {10, 4, 3, 67, 34, 9};
+        //Updation in an array 
+        arr[3] = 100;
+
+        System.out.println("Array before sorting: ");
+        System.out.println("First element " + arr[0]);
+        System.out.println("Second element " + arr[1]);
+        // last element nikalne ka aacha tarika nhi hain
+        System.out.println("last element " + arr[5]);
+        // last element nikalne ka aacha tarika hain
+        System.out.println("last element " + arr[arr.length - 1]);
+        //exception case : array out of bound because 6 is not in index 
+        //System.out.println("last element "+ arr[arr.length]);
+
+        //1 1 nhi print krna h toh for loop use krege 
+        //Traversal in an Array  
+        for (int i = 0; i < arr.length; i++) {
+            System.err.print(arr[i] + " ");
+
+        }
+        System.out.println();
+
+        //Traversal in an Array (For Each loop)
+        for (int num : arr) {
+            System.out.print(num + " ");
+        }
+        System.out.println();
+
+        System.out.println("Array after sorting : ");
+        Arrays.sort(arr);
+
+        System.out.println("First element " + arr[0]);
+        System.out.println("Second element " + arr[1]);
+        // last element nikalne ka aacha tarika nhi hain
+        System.out.println("last element " + arr[5]);
+        // last element nikalne ka aacha tarika hain
+        System.out.println("last element " + arr[arr.length - 1]);
+        //exception case : array out of bound because 6 is not in index 
+        //System.out.println("last element "+ arr[arr.length]);
+
+        //1 1 nhi print krna h toh for loop use krege 
+        //Traversal in an Array  
+        for (int i = 0; i < arr.length; i++) {
+            System.err.print(arr[i] + " ");
+
+        }
+        System.out.println();
+
+        //Traversal in an Array (For Each loop)
+        for (int num : arr) {
+            System.out.print(num + " ");
+        }
+        System.out.println();
+
+    }
+}
+
+//arrays.sort increasing order main sort krega 
+
+
+
+// Array using new keyword (literal)
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        int []arr=new int[5];
+        arr[0]=20;
+        arr[1]=30;
+        arr[2]=40;
+        arr[3]=50;
+        arr[4]=60;
+
+        for (int num : arr) {
+            System.out.println(num+" ");
+        }
+    }
+}
+
+
+// Array using new keyword : reinitilization  
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        int []arr;
+        arr=new int[5];
+        arr[0]=20;
+        arr[1]=30;
+        arr[2]=40;
+        arr[3]=50;
+        arr[4]=60;
+
+        for (int num : arr) {
+            System.out.println(num+" ");
+        }
+    }
+}
+
+//array using new keyword : and initilizing value that time
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        int[]arr = new int[]{10,20,30,49,50};//automatic lelega indexing 
+        for (int num: arr) {
+            System.out.println(num + " ");
+        }
+    }
+}
+
+
+//this is not insertion in an array : this is a normal updation
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        int[]arr = new int[]{10,20,30,47};
+        arr[2]=100;
+        for (int num: arr) {
+            System.out.println(num + " ");
+        }
+    }
+}
+
+// array mai kuch delete nhi hota hain (check by arr.length)
+//  Insertion in an array : shifting of elements (right shift)
+
+
+public class Main1 {
+
+    public static void main(String[] args) {
+        int[]arr = new int[]{10,20,30,47,68};
+        int insertIndex=2;
+        int insertValue=100;
+        for (int i = arr.length-1; i> insertIndex; i--) {
+            arr[i] = arr[i-1];
+            
+        }
+        System.out.println(Arrays.toString(arr))
+        arr[insertIndex]=insertValue;
+        System.out.println("arry after insertion:");
+        for (int num: arr) {
+            System.out.println(num + " ");
+        }
+    }
+}
+
+
+//  Deletion of element in an array,instead of calling deletion we should say shifting of elements (left shift)
+
+public class Main1 {
+
+    
+    public static void main(String[] args) {
+        int[]arr = new int[]{10,20,30,40,50};
+        int deleteIndex=2;
+        
+        for (int i =deleteIndex; i< arr.length-1; i++) {
+            arr[i] = arr[i+1];
+        }
+         arr[arr.length-1]=0;//0 will be changed accor to user 
+
+        System.out.println("Array after deletion is: ");
+        
+        for (int i =0; i < arr.length-1;i++) {
+            System.out.println(arr[i]+ " ");
+        }
+         System.out.println();
+
+         for(int num : arr ){
+        System.out.println(num+ " ");
+
+         }
+
+
+
+
+    }
+}
+
+
+
+//Copying element in an array from another array
+
+public class Main1 {
+    public static void main(String[] args) {
+        int []arr={10,20,30,40};
+        int[] copyArr=new int [7];
+        for (int i = 0; i < arr.length;i++) {
+            copyArr[i]=arr[i];
+            
+        }
+        copyArr[4]=48;
+        copyArr[5]=88;
+        copyArr[6]=29;
+
+        for (int num : copyArr) {
+            System.out.println(num+ " ");
+        }
+    }
+}
+
+//Coping element in an array from another arry by copyof
+
+import java.util.Arrays;
+
+public class Main1 {
+    public static void main(String[] args) {
+        int []arr={10,20,30,40,50};
+        int[] copyArr=Arrays.copyOf(arr,arr.length);
+
+        for (int num : copyArr) {
+            System.out.println(num+" ");
+        }
+    }
+}
+
+
+//Coping element in an array from another arry by toString
+
+import java.util.Arrays;
+
+public class Main1 {
+    public static void main(String[] args) {
+        int []arr={10,20,30,40,50};
+        int[] copyArr=Arrays.copyOf(arr,arr.length);
+
+        for (int num : copyArr) {
+            System.out.print(num+" ");
+        }
+        System.out.println();
+        System.out.println("The orignal Array is :" + Arrays.toString(arr));
+        //jaha condition or intialization nhi pta hain vaha toString 
+    }
+}
+
+//error exception out of bound not work
+
+import java.util.Arrays;
+
+public class Main {
+    public static void main(String[] args) {
+        int []arr={10,20,30,40,50};
+        int[] copyArr=Arrays.copyOf(arr,arr.length);
+
+        for (int num : copyArr) {
+            System.out.print(num+" ");
+        }
+        System.out.println();
+        System.out.println(arr[5]);
+        System.out.println("The orignal Array is :" + Arrays.toString(arr));
+        //jaha condition or intialization nhi pta hain vaha toString 
+    }
+}
+
+//exceptional Handling by try catch 
+//error exception out of bound is run the code after using try and catch 
+
+import java.util.Arrays;
+
+public class Main {
+    public static void main(String[] args) {
+        int []arr={10,20,30,40,50};
+        int[] copyArr=Arrays.copyOf(arr,arr.length);
+
+        for (int num : copyArr) {
+            System.out.print(num+" ");
+        }
+        System.out.println();
+        try {
+                System.out.println(arr[5]);
+
+        } catch (Exception/ArrayIndexOutOfBoundException e) {
+            //TODO : handle exception
+            System.out.println("Error :" + e.getMessage());
+        }
+        System.out.println("The orignal Array is :" + Arrays.toString(arr));
+        //jaha condition or intialization nhi pta hain vaha toString 
+    }
+}
+//error exception out of bound is run the code without using try and catch  
+//aacha tarika nhi h becoz error nhi pta h ki kaha error hain or humesha condition used krni pdegi 
+import java.util.Arrays;
+
+public class Main {
+    public static void main(String[] args) {
+        int []arr={10,20,30,40,50};
+        int[] copyArr=Arrays.copyOf(arr,arr.length);
+
+        for (int num : copyArr) {
+            System.out.print(num+" ");
+        }
+        System.out.println();
+        int index=5;
+        if (index>=0 && index<arr.length) {
+            System.out.println("Element at "+ index + "is :" +arr[index]);
+            
+        }else{
+            System.out.println("Index out of bound Exception");
+        }
+        System.out.println("The orignal Array is :" + Arrays.toString(arr));
+        //jaha condition or intialization nhi pta hain vaha toString 
+    }
+}
+
+
+
+//Searching : Linear Search (target found or not)
+//aacha tarika nhi hain becoz its time complexity is o(n)
+
+public class Main {
+
+    public static void main(String[] args) {
+        int []arr ={19,10,49,55,87,22,60};
+        int target =15;
+        boolean IsFound=false;
+        for (int i = 0; i < arr.length; i++) {
+           
+            if (arr[i]==target) {
+                System.out.println("Target found at index " + i);
+                IsFound=true; 
+                break;     
+            }
+        }
+    
+         if (!IsFound) {
+            System.out.println("Target  is not found");
+        } 
+    }
+}
+
+//Searching : Binary Search (aacha tarika nhi hain)
+//only used for searching and not the subject of java 
+
+import java.util.Arrays;
+
+public class Main {
+
+    public static void main(String[] args) {
+        int []arr ={19,10,49,55,87,22,60};
+        int target=15; 
+        int index =Arrays.binarySearch(arr, target);
+        if (index>=0) {
+            System.out.println("Target element found");
+        }else{
+            System.out.println("Target not found ");
+        }
+    }
+}
+
+
+
+import java.util.Arrays;
+
+//Searching : Binary Search (sorting)
+//tim sort if 47 than used it  
+
+
+public class Main {
+
+    public static void main(String[] args) {
+        int []arr ={19,10,49,55,87,22,60};
+        
+        Arrays.sort(arr);
+        System.out.println("the sorted array is :" + Arrays.toString(arr));
+    }
+}
+
+
+
+import java.util.Arrays;
+
+//Searching : Binary Search (parallel sorting)
+//when array is very large that time it is used
+
+
+public class Main {
+
+    public static void main(String[] args) {
+        int []arr ={19,10,49,55,87,22,60};
+        
+        Arrays.parallelSort(arr);
+        System.out.println("the sorted array is :" + Arrays.toString(arr));
+    }
+}
+
+
+//Arrays.toString (square brackets)
+//deepToString used for 2D array 
+//Arrays.fill (array,value) used for graph asign value 
+//equals check primitive data by values 
+//==doubleequals check non primitive data by addresss/refrence
+//equals means check value same to same
+
+
+
+//use of methods in an array
+
+import java.util.Arrays;
+
+public class Main {
+
+    public static void main(String[] args) {   
+        int[] number = { 56, 78, 3, 4, 58, 90, 23, 34 };
+    
+        //int []number={91,83,94,76,96,25,37,48};
+        System.out.println("the orignal array is " + Arrays.toString(number));
+
+        Arrays.sort(number);//(tim sort)
+        System.out.println("the sorted array is " + Arrays.toString(number));
+
+        Arrays.parallelSort(number);
+        System.out.println("The Sorted array is: " + Arrays.toString(number));
+
+         //array should be sorted before using binary search 
+
+        int index = Arrays.binarySearch(number, 4);
+        System.out.println("Found at index :" + index);
+
+        int[] copiedArray = Arrays.copyOf(number, 4);
+        System.out.println("The Copied array is: " + Arrays.toString(copiedArray));
+
+        int[] rangeCopy = Arrays.copyOfRange(number, 2, 5);
+        System.out.println("The Range Copied array is: " + Arrays.toString(rangeCopy));
+
+        int[] filledArray = new int[5];
+        Arrays.fill(filledArray, -1);
+        System.out.println("The filled array is: " + Arrays.toString(filledArray));
+
+        int[] arr1 = { 10, 20, 30 };
+        int[] arr2 = { 10, 20, 30 };
+        int[] arr3 = new int[] { 10, 20, 30 };
+
+        boolean isEqual = Arrays.equals(arr1, arr2); (equal check only value)
+        System.out.println("Is arr1 and arr2 equal?: " + isEqual);
+
+        boolean isEqual1 = Arrays.equals(arr1, arr3);
+        System.out.println("Is arr1 and arr3 equal?: " + isEqual1);
+
+      //  arr1 = arr2;
+
+        boolean isEqual2 = arr1 == arr2;
+        System.out.println("Is arr1 and arr2 equal?: " + isEqual2);
+
+
+        boolean isEqual3 = arr1 == arr3;
+        System.out.println("Is arr1 and arr3 equal?: " + isEqual3);
+
+        String str = "Amit";
+        String str1 = "Amit";
+        String str2=new String("Amit");
+        System.out.println(str==str1);
+        System.out.println(str==str2);
+
+        
+        //sysout(""+str.equals(str1));
+
+    }
+}
+
+
+
+// string equals
+
+public class student {
+
+    public static void main(String[] args) {
+        String str = "Amit";
+        String str1 = "Amit";
+        String str2=new String("Amit");
+        System.out.println(str==str1);
+        System.out.println(str==str2);
+
+        
+        System.out.println(""+str.equals(str1));
+        System.out.println(""+str1.equals(str2));
+        System.out.println(""+str.equals(str2));
+
+
+
+    }
+    
+}
+
+
+check
+//Pseudo Dynamic Array
+//array main memory storage wastage hota hain so used linkedlist 
+
+
+public class Main {
+
+    public static void main(String[] args) {
+        int[] arr1=new int[3];
+        arr1[0]=10;
+        arr1[1]=20;
+        arr1[2]=30;
+
+        for (int i = 0; i < arr1.length; i++) {
+            System.out.print(arr1[i]+" ");
+            
+        }
+        System.out.println();
+        System.out.println("Length of arr1 is: "+arr1.length);
+
+        int[] arr2=new int[arr1.length*2];
+        for (int i = 0; i < arr1.length; i++) {
+            arr2[i]=arr1[i];
+            
+        }
+        arr2[3]=40;
+        arr2[4]=50;
+        arr2[5]=60;
+
+        for (int i = 0; i < arr2.length; i++) {
+            System.out.print(arr2[i]+" ");
+            
+        }
+        System.out.println();
+        System.out.println("Length of arr2 is: "+arr2.length);
+
+        for (int i = 0; i < 6; i++) {
+            System.out.print(arr2[i]+" ");
+            
+        }
+        System.out.println();
+        System.out.println("Length of arr2 is: "+arr2.length);
+
+        arr2=arr1;
+        for (int i = 0; i < arr2.length; i++) {
+            System.out.print(arr2[i]+" ");
+            
+        }
+        System.out.println();
+        System.out.println("Length of arr2 is: "+arr2.length);
+
+        //out of bound exception because now arr2 is referencing to arr 1 which is of length 3 
+        // for (int i = 0; i <6; i++) {
+        //     System.out.print(arr2[i]+" ");
+            
+        // }
+        // System.out.println();
+        // System.out.println("Length of arr2 is: "+arr2.length);
+        
+
+
+    }
+}
+
+// array store similar type of datatype but it store any type of datatype
+//contigous and static in nature 
+
+public class Main {
+
+    public static void main(String[] args) {
+        int[]arr1 =new int[]{10,4,6};
+        for (int num : arr1) {
+            System.out.print(num+ " ");
+        }
+        System.out.println();
+
+//this object array is a class which is predefined in jdk or it is used to sysout all type of datatype
+//new keyword hain isliye usse class bolege or uska object v bna ha isliye 
+        Object[] arr2=new Object[6];
+        arr2[0]=56;
+        arr2[1]=55.67;
+        arr2[2]="Khushi";
+        arr2[3]=true;
+        arr2[4]='K';
+        arr2[5]=false;
+
+        for (int i = 0; i < arr2.length; i++) {
+            System.out.print(arr2[i]+" ");
+            
+        }
+        System.out.println();
+            
+        for (Object num : arr2) {
+            System.out.print(num+" ");
+            
+        }
+
+    }
+}
+
+//Polymorphism with array and loops
+
+class Shape{
+    void draw(){
+        System.out.println("Drawing a shape");
+    }
+}
+class Circle extends Shape{
+    int x=10;
+    String str="Circle";
+    @Override
+    void draw(){
+        System.out.println("Drawing a circle");
+
+    }
+
+}
+class Square extends Shape{
+    @Override
+    void draw(){
+        System.out.println("Drawing a square");
+
+    }
+    
+}
+public class TestPolymorphism {
+    public static void main(String[] args) {
+        Shape[] shapes= new Shape[2];
+        shapes[1]=new Circle();
+        shapes[0]=new Square();
+
+        for(Shape s:  shapes){
+            s.draw();
+
+        }
+
+
+    }
+
+    
+}
+
+
+//Passing of Array into Methods 
+
+public class Main {
+
+    public static void printArray(int[]arr){
+        System.out.println("The Array is : ");
+        for (int num : arr) {
+            System.out.print(num + " ");
+        }
+    }
+    
+    
+    public static void main(String[] args) {
+        int[]arr={10,20,30};
+        printArray(arr);
+    }
+}
+
+
+
+
+
+//Returning of Array from Methods 
+//passing of array into method
+
+import java.util.Arrays;
+
+public class Main {
+
+    public static int[] createArray(int size){
+        int[]arr=new int[size];
+        for (int i = 0; i < arr.length; i++) {
+            arr[i]=i+1;
+
+        }
+        return arr;
+    }
+    
+    
+    public static void main(String[] args) {
+       int size=5;
+       int [] result = createArray(size);
+       System.out.println("the array is : " + Arrays.toString(result));
+    }
+}
+
+
+
+// passing and returning array from method
+
+import java.util.Arrays;
+
+public class Main {
+    public static int[] createArray(int []arr) {
+        Arrays.sort(arr);
+        return arr;
+
+    }
+
+    public static void main(String[] args) {
+        
+        int[] arr = { 45, 78, 34, 56, 7 };
+        int[] result = createArray(arr);
+        System.out.println("Array is : " + Arrays.toString(result));
+
+    }
+}
+
+
+
+
+//max nd min value of array
+
+public class Main {
+
+    public static void main(String[] args) {
+        int []arr={52,3,1,6,2,8,19};
+        int max =Integer.MIN_VALUE;
+        int min=Integer.MAX_VALUE;
+        for (int num : arr) {
+            if (num>max) {
+                max=num;
+            }
+            if (num<min) {
+                min =num;
+
+            }
+
+        }
+        System.out.println("maximum value is :" + max);
+        System.out.println("maximum value is :" + min);
+    }
+}
+
+
+//add all elements of array 
+public class Main {
+
+    public static void main(String[] args) {
+        int []arr={52,3,1,6,2,8,19};
+        int sum= 0;
+        for (int num: arr) {
+            sum+=num;
+        }
+       
+        System.out.println("sum is " + sum);
+       
+    }
+}
+
+//add all even elements of array 
+public class Main {
+
+    public static void main(String[] args) {
+        int []arr={52,3,1,6,2,8,19};
+        int sum= 0;
+        for (int num: arr) {
+            if (num%2==0) {
+                sum+=num;
+
+            }
+            
+        }
+        
+        System.out.println("sum is " + sum);
+       
+    }
+}
+
+
+//Prime sum and finding index 
+import java.util.Arrays;
+
+public class Main {
+    public static boolean isPrime(int n) {
+        if(n==1) return false;
+        for(int i=2;i<=n/2;i++){
+            if(n%i==0) return false;
+        }
+        return true;
+    }
+
+    public static void sumPrime(int[] arr){
+        int sum=0;
+        int[] idx=new int[arr.length];
+
+        for(int i=0;i<arr.length;i++){
+            if(isPrime(arr[i])){
+                sum+=arr[i];
+                idx[i]=1;
+            }
+        }
+
+        System.out.println("Sum of Prime Stored in Array is:"+sum);
+        System.out.println("Prime number is at index:"+Arrays.toString(idx));
+
+    }
+    public static void main(String[] args) {
+        int[] arr={52,3,1,6,2,8,19};
+        sumPrime(arr);
+    }
+
+}
+
+
+//ArrayList (dynamic array method )
+//right insert 
+//left delete
+//add remove hain toh dynamic hain 
+// stack array se implement toh static 
+// stack arrylist se implement toh dyanamic 
+// interface ka object nhi bnega  
+list map sort 
+import java.util.ArrayList;
+
+public class Main {
+
+    public static void main(String[] args) {
+        ArrayList<Integer> list=new ArrayList<>();
+        list.add(10);
+        list.add(20);
+        list.add(30);
+        list.add(40);
+        list.add(50);
+        list.add(60);
+        list.add(20);
+        list.addFirst(200);
+        list.addLast(200);
+        list.add(2, 300);
+
+
+        System.out.println("The arraylist is : "+ list);
+        System.out.println("Size is :"+ list.size());
+        System.out.println("Is ArrayList Empty ? :"+ list.isEmpty());
+        System.out.println("It contains 20 or not ? :"+ list.contains(20));
+        System.out.println("It contains 25 or not ? :"+ list.contains(25));
+        System.out.println("First Occurance of 20 is: "+list.indexOf(20));
+        System.out.println("Last Occurance of 20 is: "+list.lastIndexOf(20));
+
+        System.out.println("The array list is : ");
+        for (int i = 0; i < list.size(); i++) {
+            System.out.print(list.get(i)+" ");
+            
+        }
+
+        System.out.println();
+        System.out.println("The array list is : ");
+        for (Integer num : list) {
+            System.out.print(num+" ");
+            
+        }
+
+        System.out.println();
+        list.add(3,100);
+
+        System.out.println("The arraylist is : "+ list);
+        System.out.println("Size is :"+ list.size());
+        System.out.println("Is ArrayList Empty ? :"+ list.isEmpty());
+        System.out.println("It contains 20 or not ? :"+ list.contains(20));
+        System.out.println("It contains 25 or not ? :"+ list.contains(25));
+        System.out.println("First Occurance of 20 is: "+list.indexOf(20));
+        System.out.println("Last Occurance of 20 is: "+list.lastIndexOf(20));
+
+        System.out.println("The element at index 4 is: "+ list.get(4));
+        System.out.println("Updating the value of 5th index to 200: "+list.set(5, 200));
+        System.out.println("Deleting element :"+list.remove(6));
+
+        System.out.println("Is ArrayList Empty ? :"+ list.isEmpty());
+        System.out.println("It contains 20 or not ? :"+ list.contains(20));
+        System.out.println("It contains 25 or not ? :"+ list.contains(25));
+        System.out.println("First Occurance of 20 is: "+list.indexOf(20));
+        System.out.println("Last Occurance of 20 is: "+list.lastIndexOf(20));
+
+        list.clear();
+
+        System.out.println("Is ArrayList Empty ? :"+ list.isEmpty());
+        System.out.println("It contains 20 or not ? :"+ list.contains(20));
+        System.out.println("It contains 25 or not ? :"+ list.contains(25));
+        System.out.println("First Occurance of 20 is: "+list.indexOf(20));
+        System.out.println("Last Occurance of 20 is: "+list.lastIndexOf(20));
+   }
+}
+
+//Printing Arraylist using Iterators class
+// arraylist is a class or it is useredefined datatype 
+// iterator interface hain (touch krke v dekh skte hain)
+//element acess by 2 : method nd class
+
+
+import java.util.ArrayList;
+import java.util.Iterator;
+
+public class Main {
+
+    public static void main(String[] args) {
+        ArrayList<String> list=new ArrayList<>();
+        list.add("Orange");
+        list.add("Mango");
+        list.add("Banana");
+        list.add("Apple");
+        list.add("Kiwi");
+        list.add("Strawberry");
+        list.add("BlueBerry");
+        list.add("Avacado");
+        list.add("Dragon Fruit");
+// it works as a tostring
+        //System.out.println(list);
+        Iterator<String> iterator=list.iterator();
+
+
+        while (iterator.hasNext()) {
+            System.out.print(iterator.next()+" ");
+            
+        }
+    }
+}
+
+
+
+
+//Printing Arraylist using Lambda Expression
+// (55 tarike ke lambda Expression)
+
+import java.util.ArrayList;
+
+public class Main {
+
+    public static void main(String[] args) {
+        ArrayList<String> list=new ArrayList<>();
+        list.add("Orange");
+        list.add("Mango");
+        list.add("Banana");
+        list.add("Apple");
+        list.add("Kiwi");
+        list.add("Strawberry");
+        list.add("BlueBerry");
+        list.add("Avacado");
+        list.add("Dragon Fruit");
+
+        System.out.println("The ArrayList is: ");
+        list.forEach(fruit->System.out.println(fruit));
+
+        
+
+
+    }
+}
+
+
+//printing Arraylist using method reference
+//scope reszulation operator (::)
+//array ke liye tostring 
+//normal ko list 
+
+import java.util.ArrayList;
+
+public class Main {
+
+    public static void main(String[] args) {
+        ArrayList<String> list=new ArrayList<>();
+        list.add("Orange");
+        list.add("Mango");
+        list.add("Banana");
+        list.add("Apple");
+        list.add("Kiwi");
+        list.add("Strawberry");
+        list.add("BlueBerry");
+        list.add("Avacado");
+        list.add("Dragon Fruit");
+
+        System.out.println("The ArrayList is: ");
+        list.forEach(System.out::println);//method refrence
+
+        
+
+
+    }
+}
+
+
+//collection write in bracket 
+
+//Fibonacci Sequence using Sliding Window of fixed size
+
+public class Main {
+    public static void main(String[] args) {
+        int n=10;
+        int first=0,second=1;
+        System.out.println("Fibonacci Sequence is : ");
+        for (int i = 1; i <=n; i++) {
+            System.out.print(first+" ");
+            int next=first+second;
+            first=second;
+            second=next;
+
+            
+        }
+    }
+
+    
+}
+
+
+//find the second largest number in array by slinding window
+public class Main {
+
+   public static int secondMax(int[] arr){
+    int first = Integer.MIN_VALUE;
+    int second =Integer.MIN_VALUE;
+
+    for (int num : arr) {
+        if (num >first) {
+          second=first ;
+          first=num; 
+        } else if(first>num && num>second){
+            second=num;
+        }
+    }
+    return second;
+   }
+   
+   
+    public static void main(String[] args) {
+        int[]arr={1,3,5,8,6}; //all number are distinct
+         int result =secondMax(arr);
+        System.out.println(result);
+    }
+}
+
+//Third Maximum from an Array : https://leetcode.com/problems/third-maximum-number/
+
+//Second Maximum from an Array
+
+
+class Solution {
+    public int thirdMax(int[] nums) {
+        long first = Long.MIN_VALUE;
+        long second = Long.MIN_VALUE;
+        long third = Long.MIN_VALUE;
+
+        for(int i : nums){
+            if(i>first){
+                third=second;
+                second=first;
+                first=i;
+            }else if (first>i && i>second){
+                third=second;
+                second=i;
+                
+            }else if(second>i && i>third){
+                third =i;
+            }
+        }
+        return third== Long.MIN_VALUE?(int)first : (int)third;
+    }
+}
+
+
+
+//max 3 Number
+public class Main {
+
+   public static int secondMax(int[] arr){
+    int first = Integer.MIN_VALUE;
+    int second =Integer.MIN_VALUE;
+    int third = Integer.MIN_VALUE;
+
+    for (int num : arr) {
+        if (num >first) {
+          second=first ;
+          first=num; 
+        } else if(first>num && num>second){
+            second=num;
+        }else if (second>num && num>third) {
+            third= num;
+        }
+    }
+    return third == Integer.MIN_VALUE ? first: third;
+   }
+   
+   
+    public static void main(String[] args) {
+        int[]arr={3,2,1}; //all number are distinct
+         int result =secondMax(arr);
+        System.out.println(result);
+    }
+}
+
+
+//Reverse an Array: Two pointer Technique
+
+import java.util.Arrays;
+
+public class Main {
+
+    public static int[] reverseArray(int[] arr){
+        for (int i = 0,j=arr.length-1; i < j; i++,j--) {
+            int temp=arr[i];
+            arr[i]=arr[j];
+            arr[j]=temp;
+            
+        }
+        return arr;
+
+
+    }
+    public static void main(String[] args) {
+        int[] arr={6,5,3,5,26,22,3};
+        int[] result=reverseArray(arr);
+        System.out.println(Arrays.toString(result));
+        
+    }
+}
+
+
+
+//Reverse an Array
+
+import java.util.Arrays;
+
+public class Main {
+
+    public static int[] reverseArray(int[] arr){
+    
+        int i = 0,j=arr.length-1;
+        while (i < j) {
+            int temp=arr[i];
+            arr[i]=arr[j];
+            arr[j]=temp;
+            i++;
+            j--;
+            
+        }
+
+        return arr;
+
+
+    }
+    public static void main(String[] args) {
+        int[] arr={6,5,3,5,26,22,3};
+        int[] result=reverseArray(arr);
+        System.out.println(Arrays.toString(result));
+        
+    }
+}
+
+
+
+
+//Remove Duplicates from a array 
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+
+public class Main {
+    public static int []removeDuplicates(int []arr){
+        List<Integer> list = new ArrayList<>();
+        for (int num : arr) {
+            if (!list.contains(num)) {
+                list.add(num);
+            }
+            
+        }
+        int []result = new int [list.size()];
+        for (int i = 0; i < list.size(); i++) {
+            result[i]=list.get(i);
+        }
+        return result;
+    }
+    
+    
+    
+    
+    public static void main(String[] args) {
+         int []arr={1,2,4,6,7,2,2,4,8};
+         int[]nums = removeDuplicates(arr);
+         System.out.println("The Unique Elements is :" +Arrays.toString(nums));
+    }
+}
+
+leetcode question is 26
+
+//if you want to debug the leetcode answer then write the main method and debug it
+public class Solution {
+    public static int removeDuplicates(int[] nums) {
+        int i = 0;//slow pointer
+        for (int j = 1; j < nums.length; j++) { //fast pointer
+            if (nums[j] != nums[i]) {
+                i++;
+                nums[i] = nums[j];
+
+            }
+        }
+
+        return i + 1;
+
+    }
+
+    public static void main(String[] args) {
+        int[] nums = {0,0,1,1,1,2,2,3,3,4};
+        int sortedLength=removeDuplicates(nums);
+        System.out.println("The Sorted length is: "+ sortedLength);
+    }
+}
+
+
+
+
+
+sorted array is given so mainly used 2 pointer 
+
+//Two Pointer 
+
+We take two variables and point the variable to some of the data given , to traverse the data . 
+It helps to reduce the time complexity from o(n2)square to o(n)
+
+when the array is sorted most probably two pointer is going to be used 
+From both ends , move towards each other 
+From both ends , where one is ahead of another one 
+
+
+these techniques used for sorted array :
+
+
+//When to recognize two pointer pattern problems:
+     1 sorted input is involved =pairs,triplets,ranges
+     2 Finding relationship between elements = sum, difference ,distance 
+     3 comparing two sequence = merging, checking,subsequences
+
+substring - continuos
+subsequences - broken but odring will be same 
+   eg 1,2,3,4,5,5
+4,5 substring / subsequence
+3,1,4,5 not a anything
+Every substring is a subsequence
+
+     4 window or segment growth /shrinkage is allowed (slinding window with condition)
+     5 whenever palindrome or symmetry checking used 2 pointer
+     6 linked list : fast nd slow pointer / hare nd tortoise algorithm / floyd's cycle detection 
+
+//Gold list of two pointer pattern:
+
+ 1 opposite ends (left, right) : 
+     used on sorted array / string 
+         1 two sum in sorted array
+         2 check if array has a pair with given sum / difference
+         3 trapping rainwater
+         4 valid palindrome 
+
+ 2 same direction (slow nd fast pointer)
+     Used in classic problems of linkedlist 
+         1 detect cycle in linkedlist
+         2 find middle node in a linkedlist
+         3 remove duplicates in sorted array 
+         4 slinding window optimization 
+
+ 3 sliding window (dynamic two pointer)
+     both pointer move forword , defining a window
+         1 longest substring without repeating character
+         2 minimum window substring
+         3 move consecutive ones with n flips 
+         4 smallest subarray with substring  
+
+ 4 partitioning nd Rrearrangements :
+     move pointer to partition array based on condition 
+         1 dutch national flag algorithm
+         2 move zeros to end 
+         3 sort array of 0's nd 1's
+         4 quick sort partition step 
+             4.1 quick select algo with its variants 
+
+ 5 merging two sequences :
+    when arrays / lists are sorted nd asked for merging
+         1 merge two sorted array 
+         2 merge k sorted lists 
+         3 intersection / union of two sorted array 
+        
+ 6 subsequence and matching :
+    comparing two sequence with movement rules 
+         1 is subsequence ?
+         2 longest common prefix using two pointer 
+        3 comparing string with backspace 
+
+ 7 geometric / range based question :
+    used two pointer shrink/grow 
+        1 container with most water 
+        2 max area histogram
+        3 minimum difference pair in sorted array
+        
+ 8 tripplets and beyond (k-sum) :
+     1 3-sum,4-sum,k-sum
+     2 triangle triplets count 
+     3 coynt triplets with sum small than target 
+
+ 9 binary search and its variants :
+    
+ 10 monotroic shrinking (continuos badhna / ghatna):
+
+
+
+
+//Leetcode 283 by swaping
+// by fast nd slow pointer 
+/*Example 1:
+// move zero
+Input: nums = [0,1,0,3,12]
+Output: [1,3,12,0,0]*/
+
+class Main {
+
+    public void moveZeroes(int[] nums) {
+
+        int n = nums.length;
+        int lastZero = 0; //slow pointer 
+        for (int i = 0; i < n; i++) {//i is a fast pointer 
+            if (nums[i] != 0) {
+                int temp = nums[i];
+                nums[i] = nums[lastZero];
+                nums[lastZero] = temp;
+                lastZero++;
+            }
+
+        }
+
+    }
+
+}
+            0 n-1
+            0k-1
+            k n-1
+
+// reverse/ rotate a array 
+class Main {
+    public static int [] reverse (int[]nums,int i , int j ){
+        // int i = 0,j=arr.length-1;
+        while (i < j) {
+            int temp=nums[i];
+            nums[i]=nums[j];
+            nums[j]= temp;
+        }
+
+        return nums;
+     }
+
+    
+    
+    public void rotate(int[] nums, int k) {
+        int n = nums.length;
+        k = k%n;
+        reverse (nums,0,n-1);
+        reverse (nums,0,k-1);
+        reverse(nums,k,n-1);
+    }
+
+}
+
+
+
+//dutch national flag
+//sortColors : 75
+            class Solution {
+    public void sortColors(int[] nums) {
+        int current = 0;
+        int left = 0;
+        int right =nums.length-1;
+        while(current <= right){
+            if(nums[current]==0){
+                int temp = nums[left];
+                nums[left]=nums[current];
+                nums[current] = temp;
+                left++;
+                current++;
+            }else if(nums[current]==1){
+                current++;
+            }else{
+               int temp= nums[current];
+               nums[current]=nums[right];
+               nums[right]=temp;
+                right--;
+            }
+        }
+    }
+}
+
+/*else{
+               int temp= nums[current];
+               nums[current]=nums[right];
+               nums[right]=temp;
+                right--;
+                current++;//if we add this current then it skip the value
+            }
+            eg [2,0,1,2,0,1,2]
+            swap 2 to 2 ; but it ignore 2 nd go forward */
+
+
+
+
+
+
+//Twosum 2 :bekr tarika hain (167)
+
+class Solution {
+    public int[] twoSum(int[] numbers, int target) {
+        for (int i = 0; i < numbers.length; i++) {
+            for (int j = (i + 1); j < numbers.length; j++) {
+                if (numbers[i]+numbers[j] == target) {
+                    return new int[]{i + 1, j + 1};
+
+                }
+            }
+
+        }
+        return new int[]{-1, -1};
+    }
+}
+
+
+//twosum 2 : aacha tarik hain (167)
+class Solution {
+    public int[] twoSum(int[] numbers, int target) {
+        int left = 0;
+        int right=numbers.length-1;
+        while(left<right){
+            if(numbers[left]+numbers[right]==target){
+            return new int []{left+1,right+1};
+        }else if (numbers[left]+numbers[right]<target){
+            left++;
+        }else{
+            right--;
+        }
+       
+        }
+        return new int []{-1,-1};
+    }
+}
+
+
+//twosum 2 : aacha tarik hain (167)
+class Solution {
+    public int[] twoSum(int[] numbers, int target) {
+        int left = 0;
+        int right=numbers.length-1;
+        while(left<right){
+            int sum =numbers[left]+numbers[right];
+            if(sum==target){
+            return new int []{left+1,right+1};
+        }else if (sum<target){
+            left++;
+        }else{
+            right--;
+        }
+       
+        }
+        return new int []{-1,-1};
+    }
+}
+
+//boats to save people : (881)
+class Solution {
+
+    public int numRescueBoats(int[] people, int limit) {
+        Arrays.sort(people);
+        int left = 0;
+        int right = people.length - 1;
+        int boats = 0;
+        while (left <= right) {
+            if (people[left] + people[right] <= limit) {
+                left++;
+                right--;
+                boats++;
+
+            } else {
+                right--;
+                boats++;
+            }
+            //boats++; directly update
+        }
+        return boats;
+    }
+}
+
+
+
+//differtiate even and odd element of array and make them like that jisse humesha positive value ArrayIndexOutOfBoundException
+public class Main {
+
+    public static void main(String[] args) {
+        int []arr={7,3,2,1,5,10};
+        int even=0;
+        int odd=0;
+        for (int i = 0; i < arr.length; i++) {
+            if (arr[i]%2==0) {
+                even++;
+            }
+            else{
+                odd++;
+            }
+            
+        }if (even>odd) {
+            System.out.println(even-odd);
+        }else{
+            System.out.println(odd-even);
+        }
+    }
+}   
+
+
+//pattern printing 
+
+public class khushi {
+
+    public static void main(String[] args) {
+        int n[] ={1,2,3,4,5};
+        for (int i = 0; i < n.length; i++) {
+            for (int j = (i+1); j < n.length; j++) {
+                System.out.println("(" +n[i] + "," + n[j] +")");
+                
+            }
+        }
+        System.out.println();
+    }
+}
+
+
+//pattern printing of sub array  
+
+public class khushi {
+
+    public static void main(String[] args) {
+        int arr[] ={2,4,6,8,10};
+        for (int i = 0; i < arr.length; i++) {
+            for (int j = i; j < arr.length; j++) {
+                for (int k = i; k < j; k++) {
+                    System.out.print( arr[k] + " ");
+                }
+            }
+            System.out.println();
+        }
+    }
+}
+
+//kadens theorem / max subarray : (53)
+
+class Solution {
+    public int maxSubArray(int[] nums) {
+        int currentSum=0;
+        int maxSum=nums[0];
+
+        for(int i=0;i<nums.length;i++){
+            if(currentSum<0) currentSum=0;
+            currentSum += nums[i];
+            maxSum=Math.max(maxSum,currentSum);
+           }
+            return maxSum;
+        }
+    }
+
+
+    // binarySearch (704)
+    class Solution {
+    public int search(int[] nums, int target) {
+        int n = nums.length;
+        int si =0, ei =n-1;
+
+        while(si <= ei){
+            int mid = (si + ei)/2;
+
+            if(nums[mid] == target){
+                return mid;
+            }else if (nums[mid]>target){
+                ei = mid-1;
+            }else{
+                si = mid+1;
+            }
+        }
+        return -1;
+    }
+}
+
+
+//(136) find a single number 
+class Solution {
+    public int singleNumber(int[] nums) {
+        int n = nums.length;
+        int Xor =0;
+        for(int i =0; i<n; i++){
+            Xor = nums[i]^Xor;
+        }
+        return Xor;
+    }
+}
+
+
+// missing number (268)
+class Solution {
+    public int missingNumber(int[] nums) {
+        int n = nums.length;
+        int range= 0;
+        int sum= 0;
+        for(int i = 0; i<=n; i++){
+            range += i;
+        }
+        for (int j = 0; j<n; j++){
+            sum += nums[j];
+        }
+        return range - sum;
+    }
+}
+
+
+// search insert position (35)
+class Solution {
+    public int searchInsert(int[] nums, int target) {
+        int n = nums.length;
+        int si = 0 , ei= n-1;
+
+        while(si<=ei){
+            int mid = si + (ei -si)/2;
+            if(nums[mid] == target)return mid ;
+            else if(nums[mid] > target) ei = mid - 1;
+            else si = mid + 1;
+        }
+            return si;
+    }
+}
+
+
+// single element is sorted (540)  1st method brut force code 
+class Solution {
+    public int singleNonDuplicate(int[] nums) {
+        int Xor = 0;
+        int n = nums.length - 1;
+
+        for(int i = 0 ; i <=n ; i ++){
+            Xor = nums[i]^Xor;
+        }
+        return Xor ;
+    }
+}
+
+//single element is sorted (540) 2nd method
+class Solution {
+    public int singleNonDuplicate(int[] nums) {
+        int n = nums.length;
+        int si=0 , ei=n-1;
+        if(n==1){
+            return nums[0];//corner case
+        }
+
+        while(si<=ei){
+            int mid=si+(ei-si)/2;
+
+            if(mid==0 && nums[mid]!=nums[mid+1]){ //corner code
+                return nums[mid];
+            }
+
+             if(mid==n-1 && nums[mid]!=nums[mid-1]){//corner code
+                return nums[mid];
+            }
+
+            if(nums[mid]!=nums[mid-1] && nums[mid]!=nums[mid+1]) {
+                return nums[mid];
+            }
+            else if(mid%2==0){ //even code
+            if(nums[mid-1]==nums[mid]){
+                ei=mid-1;
+            }else{
+                si=mid+1;
+            }
+            }
+             else{ //odd
+                if(nums[mid]==nums[mid-1]){
+                    si=mid+1;
+                }
+                else{
+                    ei=mid-1;
+                }
+             }
+        }
+        return -1;
+    }
+}   
+
+//find Peak Element (162)
+//some testcase are not passed(no submission)
+class Solution {
+    public int findPeakElement(int[] nums) {
+        int n =nums.length;
+        int si=0,ei=n-1;
+        while(si<=ei){
+            int mid=si+(ei-si)/2;
+            if(nums[mid]<nums[mid+1]){
+                si=mid+1;
+            }else{
+                ei=mid-1;
+            }
+
+        }
+        return si;
+    }
+}
+
+//all test case pass(while loop condition false hongi tb print hoga yeah)
+class Solution {
+    public int findPeakElement(int[] nums) {
+        int n =nums.length;
+        int si=0,ei=n-1;
+        while(si<ei){
+            int mid=si+(ei-si)/2;
+            if(nums[mid] < nums[mid+1]){
+                si=mid+1;
+            }else{
+                ei=mid;
+            }
+
+        }
+        return si;
+    }
+}
+
+//11 leetcode contain water  
+class Main{
+    public static int maxArea(int[] height) {
+        int maxArea= 0;
+        int left=0;
+        int right=height.length-1;
+        while(left<right){
+
+         System.out.println("left is :" +left);
+         System.out.println("right is :" +right);
+
+            int width=right-left;
+            int h=Math.min(height[left],height[right]);
+
+            System.out.println( "width is  :" +width );
+            System.out.println("h is: "+ h);
+
+            int area=width*h;
+
+            if(area>maxArea){
+                maxArea=area;
+
+            }
+            System.out.println("area is: "+ area);
+            System.out.println("area is: "+ maxArea);
+            
+            if(height[left]<height[right]){
+                left++;
+
+            }else{
+                right--;
+            }
+        }
+    return maxArea; 
+    }
+    public static void main(String[] args) {
+      int [] arr={1,8,6,2,5,4,8,3,7};
+      int result=maxArea(arr);
+      System.out.println("the max area is "+ result);
+    }
+}
+
+
+(278)
+public class Solution extends VersionControl {
+    public int firstBadVersion(int n) {
+        int left=1;
+        int right=n;
+
+        while(left<right){
+            int mid=left+(right-left)/2;
+            if(isBadVersion(mid)){
+                right=mid;
+            }
+            else{
+                left=mid+1;
+            }
+        }
+        return left;
+    }
+}
+
+
+square root (69)
+class Solution {
+    public int mySqrt(int x) {
+        if(x==0){
+            return 0;
+        }
+        int left=1;
+        int right=x;
+
+        while(left<=right){
+            int mid=left+(right-left)/2;
+            long square=(long)mid*mid;
+            if(square==x){
+                return mid;
+            }else if(square<x){
+                left=mid+1;
+
+            }else{
+                right=mid-1;
+            }
+        }
+         return right;
+    }
+   
+}
+
+guessNumber is higher or lower(374)
+public class Solution extends GuessGame {
+    public int guessNumber(int n) {
+        int left=1;
+        int right=n;
+
+        while(left<=right){
+            int mid=left+(right-left)/2;
+            int result=guess(mid);
+            if(result==0){
+                return mid;
+            }else if(result<1){
+                right=mid-1;
+            }else{
+                left=mid+1;
+            }
+        }
+        return -1;
+    }
+}

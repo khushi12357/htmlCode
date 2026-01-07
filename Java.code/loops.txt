@@ -1,0 +1,198 @@
+//if else loop
+import java.util.Scanner;
+
+public class Main {
+
+  public static void main(String[] args) {
+    Scanner sc=new Scanner(System.in);
+    // give statement for knowing code is run 
+    System.out.println("enter a number : "); 
+   int num=sc.nextInt();
+    //int num =90;
+    if (num>=78) {
+      System.out.println("the number is "+ num + " is greater than 78");
+    }else{
+      System.out.println("the number is : " + num + " is samller than 78");
+    }
+  }
+}
+
+
+//else if ladder
+import java.util.Scanner;
+
+public class Main {
+
+  public static void main(String[] args) {
+    Scanner sc=new Scanner(System.in);
+    System.out.println("enter a number : "); 
+   int num=sc.nextInt();
+    //int num =90;
+    if (num>0) {
+      System.out.println("the number is "+ num + " is positive");
+    }else if (num==0) {
+      System.out.println("the number is neither positive nor negative");
+    }
+    else{
+      System.out.println("the number is : " + num + " is negative");
+    }
+  }
+}
+
+
+
+
+//   SWITCH 
+    int day = 3;
+    switch (day) {
+        case 1:
+           System.err.println("Monday"); 
+            break;
+         case 2:
+           System.err.println("Tuesday"); 
+            break;
+         case 3:
+           System.err.println("Wednesday"); 
+            break;
+         case 4:
+           System.err.println("Thrusday"); 
+            break;
+         case 5:
+           System.err.println("friday"); 
+            break;
+         case 6:
+           System.err.println("saturday"); 
+            break;
+         case 7:
+           System.err.println("Sunday"); 
+            break;
+        default:
+            System.out.println("bhaiya ek week mai 7 hi din hote hai");
+    }
+
+
+    // IF ELSE BY BOOLEAN EXPRESSION
+public class Main {
+
+  public static void main(String[] args) {
+    int age = 20;//10
+    boolean hasID=false; //true
+    if (age>=18) {
+      if (hasID) {
+        System.out.println("entry is allowed");
+      }else{
+        System.out.println("id card is required or entry not allowed");
+      }
+     }else{
+      System.out.println("underage");
+     }
+  }
+}
+
+
+
+
+//NESTED LOOP 
+ public class Main {
+
+    public static void main(String[] args) { 
+      int department = 1;
+      int year = 2;
+        switch (department) {
+            case 1:
+                switch (year) {
+                    case 1: 
+                        System.out.println("CSE - FIRST YEAR");
+                         break;
+                     case 2:
+                        System.out.println("CSE - SECOND YEAR");
+                        break;
+                    case 3:
+                        System.out.println("CSE - THIRD YEAR");
+                        break;
+                    case 4:
+                         System.out.println("CSE - FOURTH YEAR");
+                         break;
+           
+                     default:
+                        System.out.println("please enter a number between 1 to 4");
+                        break;
+                
+                } 
+                
+                break;
+            case 2 :
+                switch (year) {
+                    case 1 : 
+                        System.out.println("MECHANICAL- FIRST YEAR");
+                         break;
+                     case 2:
+                        System.out.println("MECHANICAL - SECOND YEAR");
+                        break;
+                    case 3:
+                        System.out.println("MECHANICAL - THIRD YEAR");
+                        break;
+                    case 4:
+                         System.out.println("MECHANICAL - FOURTH YEAR");
+                         break;  
+                    
+                    default:
+                        System.out.println("please enter a number between 1 to 4");
+                        break;
+                }
+
+                break;
+            case 3 :
+                switch (year) {
+                    case 1 : 
+                        System.out.println("IT- FIRST YEAR");
+                         break;
+                     case 2:
+                        System.out.println("IT  - SECOND YEAR");
+                        break;
+                    case 3:
+                        System.out.println("IT - THIRD YEAR");
+                        break;
+                    case 4:
+                         System.out.println("IT - FOURTH YEAR");
+                         break;  
+                    
+                    default:
+                        System.out.println("please enter a number between 1 to 4");
+                        break;
+                }
+            }
+        }
+    }
+
+
+// find hcf  value same for lcm
+   import java.util.Scanner;
+
+public class Main {
+
+  public static void main(String[] args) {
+     Scanner sc=new Scanner(System.in);
+     System.out.println("enter a num1 ");
+     int num1=sc.nextInt();
+     System.out.println("enter a num2 ");
+     int num2 = sc.nextInt();
+     System.out.println("enter a num3");
+     int num3 = sc.nextInt();
+      //int num1 = 245;
+      //int num2 = 345;
+      //int num3 =445;
+      int hcf = 1;
+      for (int i = 1; i <=num1 && i <=num2 && i<=num3; i++) {
+        if (num1%i==0 && num2%i==0 && num3%i==0) {
+          hcf=i;
+        }
+      }
+      System.out.println("hcf is " + hcf);
+}
+}
+
+    //for each loop 
+    //for(data_type obj : data_type){
+      obj.method();
+    }  

@@ -1,0 +1,575 @@
+Armstrong number : when we have 3 digit like 153 then the power of these number is is 3
+1+125+27=153
+
+
+//armstrong number or not  //count while 
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("enter a number: ");
+        int num = sc.nextInt();
+        // int originalnumber=number ;
+        int result = 0;
+        int numofdigit = 0;
+        int temp = num;
+        while (temp != 0) {
+            temp = temp / 10;
+            numofdigit++;
+
+        }
+        temp = num;
+        while (temp != 0) {
+            int digit = temp % 10;
+            result += Math.pow(digit, numofdigit);
+            temp = temp / 10;
+
+        }
+        if (result == num) {
+            System.out.println(num + " is a armstrong number");
+
+        } else {
+            System.out.println(num + " is not a armstrong number");
+        }
+
+    }
+}
+
+
+
+
+//perfect number
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        for (int num = 1; num <= 1000; num++) {
+            int result = 0;
+            for (int i = 1; i <= num / 2; i++) {
+                if (num % i == 0) {
+                    result += i;
+                }
+            }
+
+            if (result == num) {
+                System.out.println(num + " ");
+
+            }
+        }
+    }
+}
+
+//armstrong number betwwen 1 to 100
+//when we take value & count the digit and power of these count digit in the each value term then value ==answer
+//eg 153 = count =3 1^3+5^3+3^3+ = 153  
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("enter a num1");
+        int  num1 =sc .nextInt();
+        System.out.println("enter a numb2");
+        int num2 =sc.nextInt();
+       
+        for (int i = num1; i <=num2; i++) {
+            int originalNumber= i;
+            int numofdigit = 0;
+            int temp=i;
+        
+        while (temp !=0) {
+            int digit =temp  %10;
+            numofdigit=numofdigit*10+digit;
+            temp = temp / 10;
+        }
+
+        if (originalNumber==numofdigit) {
+            System.out.println(originalNumber );
+        }
+        }
+    }
+    }
+
+    
+
+
+
+//armstrong number or not  
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("enter a number: ");
+        int num = sc.nextInt();
+        // int originalnumber=number ;
+        int result = 0;
+        int numofdigit = 0;
+        int temp = num;
+        while (temp != 0) {
+            temp = temp / 10;
+            numofdigit++;
+
+        }
+        temp = num;
+        while (temp != 0) {
+            int digit = temp % 10;
+            result += Math.pow(digit, numofdigit);
+            temp = temp / 10;
+
+        }
+        if (result == num) {
+            System.out.println(num + " is a armstrong number");
+
+        } else {
+            System.out.println(num + " is not a armstrong number");
+        }
+
+    }
+}
+
+
+
+
+
+//perfect number or not 
+//add divisors which is divide the whole value and if divisor == value then it is perfect number 
+//eg 6 = 1+2+3=6
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("enter a number: ");
+        int num = sc.nextInt();
+        int result=0;
+        for (int i = 1; i <=num/2; i++) {
+    if (num%i==0) {
+        
+        result+=i; 
+      }
+}
+if (result==num) {
+            System.out.println(num + " is a perfect number");
+
+        } else {
+            System.out.println(num + " is not a perfect number");
+        }
+    }
+}
+
+
+
+//perfect number for 1 to 1000
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        for (int num = 1; num <= 1000; num++) {
+            int result = 0;
+            for (int i = 1; i <= num / 2; i++) {
+                if (num % i == 0) {
+                    result += i;
+                }
+            }
+
+            if (result == num) {
+                System.out.println(num + " ");
+
+            }
+        }
+    }
+}
+
+
+//strong number or not 
+// when we take value and factorial as a per digit then add it if value ==sum 
+//eg 145= 1!+4!+5!=1+24+120=145
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("enter a num");
+        int number = sc.nextInt();
+
+        int sum = 0;
+        int originalnumber= number;
+
+        while (number != 0) {
+            int digit = number % 10;
+            int factorial = 1;
+
+            for (int i = 1; i <= digit; i++) {
+                factorial *= i;
+
+            }
+            sum += factorial;
+            // to remove digit value we use this again and again
+            number /= 10;
+
+        }
+        if (sum == originalnumber) {
+            System.out.println(originalnumber + " is a strong number");
+
+        } else {
+            System.out.println(originalnumber + " is not a strong number");
+        }
+
+    }
+}
+
+
+
+// strong number between 1 to 145
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        
+        for (int num = 1; num <= 145; num++) {
+            int sum = 0;
+            int originalnumber = num;
+            int temp = num;
+            while (temp != 0) {
+                int digit = temp % 10;
+                int factorial = 1;
+                for (int i = 1; i <= digit; i++) {
+                    factorial *= i;
+
+                }
+                sum += factorial;
+                temp /= 10;
+            }
+
+            if (sum == originalnumber) {
+                System.out.println(originalnumber + " is a strong number");
+
+            }
+
+        }
+    }
+}
+
+
+
+//automorphic number or not
+//we take value then square it and the lastdigit of square is equal to the value 
+//eg value=5,5^2=25 then last digit is 5 nd value is also 5 
+//eg value=25,25^2=625 then last two digit is 25 nd value is also 25 
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("enter a value");
+        int num = sc.nextInt();
+
+        int square = num *num;
+        int temp = num;
+        int digit = 0;
+          while (temp != 0) {
+            temp = temp / 10;
+            digit++;
+
+        }
+        
+        int modulus = (int)Math.pow(10,digit);
+        int lastdigit=square%modulus;
+
+        
+        if (lastdigit== num) {
+            System.out.println(num + " is a automrphic number");
+
+        } else {
+            System.out.println(num + " is not a automorphic number");
+        }
+
+
+        }
+        
+    }
+
+
+
+// Automorphic number between 1 to 100
+public class Main {
+
+    public static void main(String[] args) {
+
+        for (int num = 1; num <= 100; num++) {
+
+            int square = num * num;
+            int temp = num;
+            int digit = 0;
+            while (temp != 0) {
+                temp = temp / 10;
+                digit++;
+
+            }
+
+            int modulus = (int) Math.pow(10, digit);
+            int lastdigit = square % modulus;
+
+            if (lastdigit == num) {
+                System.out.println(num + " is a automrphic number");
+            }
+
+        }
+
+    }
+}
+
+
+
+//niven and harshad number
+//taking value then sum of digit then divide the value to the sum of digit if it divide whole value 
+//eg 1729 sum = 1+7+2+9=19 , 1729/19=91 
+public class Main {
+
+    public static void main(String[] args) {
+        int num = 18;
+        int digitsum= 0;
+        int temp = num;
+        while (temp!= 0) {
+            int digit =temp%10;
+            digitsum+=digit;
+             temp = temp/10;
+
+        }
+        if (num%digitsum==0) {
+            System.out.println("it is a harshad number ");
+        }else{
+            System.out.println("it is not a harshad number");
+        }
+     }
+}
+
+
+//niven or harshad number between 1 to 100
+public class Main {
+
+    public static void main(String[] args) {
+        for (int num = 1; num <= 100; num++) {
+
+            int digitsum = 0;
+            int temp = num;
+            while (temp != 0) {
+                int digit = temp % 10;
+                digitsum += digit;
+                temp = temp / 10;
+
+            }
+            if (num % digitsum == 0) {
+                System.out.println(num +  " it is a harshad number ");
+
+            }
+        }
+    }
+}
+
+
+
+//disarium number or not 
+//taking value then power of there position vise in the value then answer of power value add together then check num==sum
+//eg 175 , 1^1+7^2+5^3=175 
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("enter a number ");
+        int number = sc.nextInt();
+        int  digitcount= 0;
+        int temp = number; 
+        
+        
+        while (temp!=0) {
+            temp/=10;
+            digitcount++;
+          }
+
+        int sum=0;
+        temp=number;
+        int position= digitcount;
+
+        while (temp!=0) {
+            int digit =temp%10;
+            sum+=Math.pow(digit, position);
+            temp/=10;
+            position--;
+        }
+        if (sum==number) {
+            System.out.println("it is a disarium number");
+        }else{
+            System.out.println("it is not a disarium number");
+        }
+    }
+}
+
+
+
+// Disarium number between 1 to 100
+public class Main {
+
+    public static void main(String[] args) {
+        for (int number = 1; number <= 100; number++) {
+
+            int digitcount = 0;
+            int temp = number;
+
+            while (temp != 0) {
+                temp /= 10;
+                digitcount++;
+            }
+
+            int sum = 0;
+            temp = number;
+            int position = digitcount;
+
+            while (temp != 0) {
+                int digit = temp % 10;
+                sum += Math.pow(digit, position);
+                temp /= 10;
+                position--;
+            }
+            if (sum == number) {
+                System.out.println(number + " it is a disarium number");
+            }
+        }
+    }
+}
+
+
+
+//kaprekar number  
+// taking value then square of this value then split into parts according to the value digit then answer of square value is split into these parts then add the square split digit  then number then add==value 
+//eg 45 ,45^2= 2025 so  split the value in 2 parts because we have two digit the add 20 + 25 = 45 has 2 right nd left part
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("enter a input");
+        int num = sc.nextInt();
+        int square = num*num;
+
+        int temp = num;
+        int numofdigit = 0;
+        
+
+        while (temp!=0) {
+            temp =temp/10;
+            numofdigit++;
+        }
+        int divisor =(int) Math.pow(10, numofdigit);
+        
+        int right = square%divisor;
+        int left = square/divisor;
+        
+        if ((left + right)==num) {
+            System.out.println("It is a kaprekar number");
+        }
+        else{
+            System.out.println("It is a not kaprekar number");
+        }
+    }
+}
+
+
+//kaprekar number between 1 to 100
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        for (int num = 1; num <= 100; num++) {
+            int square = num * num;
+            int temp = num;
+            int numofdigit = 0;
+
+            while (temp != 0) {
+                temp = temp / 10;
+                numofdigit++;
+            }
+            int divisor = (int) Math.pow(10, numofdigit);
+
+            int right = square % divisor;
+            int left = square / divisor;
+
+            if ((left + right) == num) {
+                System.out.println(num + " It is a kaprekar number");
+            }
+        }
+    }
+
+}
+
+//spy number 
+//we taking number then add the number digit single then product these of digit if add==product 
+//eg 123 sum = 1+2+3 = 6 , product= 1*2*3 = 6 ( sum==product )
+public class Main {
+
+    public static void main(String[] args) {
+        int num = 123;
+        int temp = num; 
+         int sum=0;
+        int product =1;
+
+        while (temp!=0) {
+             int digit= temp%10;
+            sum+=digit;
+            product*=digit;
+            temp/=10;
+        
+    }
+    if (sum==product) {
+        System.out.println("it is a spy number ");
+    }else{
+        System.out.println("it is not a spy number");
+    }
+}
+}
+
+
+
+//spy number between 1 to 100
+public class Main {
+
+    public static void main(String[] args) {
+    
+        for (int num= 1; num <=100; num++) {
+        int temp = num; 
+        int sum=0;
+        int product =1;
+
+        while (temp!=0) {
+             int digit= temp%10;
+            sum+=digit;
+            product*=digit;
+            temp/=10;
+        
+    }
+    if (sum==product) {
+        System.out.println(num + " it is a spy number ");
+}
+}
+}
+}
+
+
+

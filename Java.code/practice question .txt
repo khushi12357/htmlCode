@@ -1,0 +1,368 @@
+// for printing positive number (5)
+
+import java.util.Scanner;
+
+public class Main {
+
+  public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+   System.out.println("enter a number: ");
+   int num=sc.nextInt();
+        if (num>0) {
+            System.out.println(num+"  is positive Number");
+            
+        }
+        else {
+            System.out.println(num+ " is negative Number");
+            
+        }
+
+   }
+   
+  }
+
+
+//for printing even number (4)
+
+
+  import java.util.Scanner;
+
+public class Main {
+
+  public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+   System.out.println("enter a number: ");
+   int num=sc.nextInt();
+        if (num%2==0) {
+            System.out.println(num+"  is even Number");
+            
+        }
+        else {
+            System.out.println(num+ " is odd Number");
+            
+        }
+
+   }
+   
+  }
+
+
+//for printing number divisible by 3 & 5(15)
+
+import java.util.Scanner;
+
+public class Main {
+
+  public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+   System.out.println("enter a number: ");
+   int num=sc.nextInt();
+   
+        if (num%3==0 && num%5==0) {
+            System.out.println(num+"  is divisible by 3 & 5");
+            
+        }
+        else {
+            System.out.println(num+ " is not divisible Number");
+            
+        }
+
+   }
+   
+  }
+
+// determine e is a vowel in character
+
+public class Main {
+
+  public static void main(String[] args) {
+   char ch = 'e';
+        if (ch== 'e' || ch=='E') {
+            System.out.println(ch + " is a vowel  ");
+            
+        }
+        else {
+            System.out.println(ch + " is not a vowel");
+            
+        }
+
+   }
+   
+  }
+
+
+  //determine a character is a vowel 
+
+public class Main {
+    
+    public static void main(String[] args) {
+       
+        char ch = 'b';
+        if (ch>='a' && ch<='z') {
+            if (ch=='a'|| ch=='e'|| ch=='i' || ch=='o'|| ch=='u') {
+                 System.out.println("  vowel: " +ch);  
+            }else{
+                 System.out.println("  consonant: " +ch);  
+            }
+        }
+            
+        }
+    }
+
+
+
+
+
+  //find the greater number 
+  public class Main {
+
+  public static void main(String[] args) {
+   int num1 = 7;
+   int num2 =9; 
+        if (num1>num2 ) {
+            System.out.println("the greater number is :" + num1);
+            
+        }else if (num1<num2) {
+           System.out.println("the greater number is :" + num2);
+        }
+        else {
+       System.out.println("both are equal");
+        }
+
+   }
+   
+  }
+
+
+// find the multiple of 16 
+public class Main {
+
+  public static void main(String[] args) {
+    int num = 16;
+    if (num%4==0) {
+      System.out.println(num + " is a multiple of 4");
+       }
+      else{
+        System.out.println(num + " is not a multiple of 4");
+      }
+    }
+  }
+
+
+
+
+    // for printing zero number (0)
+
+import java.util.Scanner;
+
+public class Main {
+
+  public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+   System.out.println("enter a number: ");
+   int num=sc.nextInt();
+        if (num>0) {
+            System.out.println(num + "  is positive Number");
+        }
+           else if (num<0) {
+            System.out.println(num + "is a negaative number");
+           } 
+        
+        else {
+            System.out.println("zero");
+            
+        }   
+  }
+}
+
+
+//find the leap year of 2024
+public class Main {
+
+    public static void main(String[] args) {
+        int year=2024;
+        if ((year%2==0) || (year%4==0)) {
+            System.out.println("The year is Leap Year");
+            
+        }else{
+            System.out.println("The year is not a Leap Year");
+            
+        }
+    }
+}
+
+
+// find a who is eligible for vote
+import java.util.Scanner;
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner scanner=new Scanner(System.in);
+        System.out.println("Enter a number");
+        int age = scanner.nextInt();
+        if (age<=20) {
+            System.out.println("you are eligible to vote");
+            
+        }else{
+        System.out.println("you are not eligible");
+        }
+
+        
+    }
+}
+
+
+Print Pattern: 5 4 3 2 1
+Input: n = 5
+Output: 5 4 3 2 1
+Explanation: Use for loop from n to 1.
+
+Print Pattern: 1 1 2 1 2 3
+Input: n = 3
+Output:
+1
+1 2
+1 2 3
+Explanation: Use nested for loops - outer for rows, inner for numbers.
+
+Sum of Arithmetic Progression
+Input: first = 2, diff = 3, n = 5
+Output: 40
+Explanation: 2 + 5 + 8 + 11 + 14 = 40. Use for loop.
+
+Sum of Geometric Progression
+Input: first = 2, ratio = 3, n = 4
+Output: 80
+Explanation: 2 + 6 + 18 + 54 = 80. Use for loop.
+
+Find Missing Number in Series
+Input: series 1 to 5, missing 3
+Output: 3
+Explanation: Sum should be 15, actual sum is 12, difference is 3.
+
+Check if Number is Triangular
+Input: n = 10
+Output: True
+Explanation: 10 = 1+2+3+4. Use while loop to check.
+
+Find Nth Triangular Number
+Input: n = 4
+Output: 10
+Explanation: 4th triangular number = 1+2+3+4 = 10.
+
+Check if Number is Square Number
+Input: n = 16
+Output: True
+Explanation: 16 = 4². Use for loop to check.
+
+Find Square Root using Loops
+Input: n = 25
+Output: 5
+Explanation: Use for loop to find i where i² = n.
+
+Complex Number Theory Problems
+Find All Prime Factors
+Input: n = 12
+Output: 2, 2, 3
+Explanation: 12 = 2² × 3. Use while loop with division.
+
+Count Prime Factors
+Input: n = 12
+Output: 3
+Explanation: Prime factors are 2, 2, 3 (count = 3).
+
+Find Largest Prime Factor
+Input: n = 13
+Output: 13
+Explanation: 13 is prime, so largest prime factor is 13 itself.
+
+Check if Number is Semiprime
+Input: n = 6
+Output: True
+Explanation: 6 = 2 × 3 (product of exactly two primes).
+
+Find Euler's Totient Function φ(n)
+Input: n = 9
+Output: 6
+Explanation: Numbers coprime to 9: 1, 2, 4, 5, 7, 8. Count = 6.
+
+Check if Numbers are Amicable
+Input: a = 220, b = 284
+Output: True
+Explanation: Sum of divisors of 220 = 284, sum of divisors of 284 = 220.
+
+Find Next Prime Number
+Input: n = 10
+Output: 11
+Explanation: First prime number greater than 10 is 11.
+Find Previous Prime Number
+Input: n = 10
+Output: 7
+Explanation: Largest prime number less than 10 is 7.
+Count Digits in Factorial
+Input: n = 5
+Output: 3
+Explanation: 5! = 120 has 3 digits.
+Find Sum of Prime Numbers up to N
+Input: n = 10
+Output: 17
+Explanation: 2 + 3 + 5 + 7 = 17.
+Special Sequences and Series
+Find Catalan Number
+Input: n = 3
+Output: 5
+Explanation: 3rd Catalan number is 5. Use formula with loops.
+Generate Lucas Numbers
+Input: n = 5
+Output: 2, 1, 3, 4, 7
+Explanation: Like Fibonacci but starts with 2, 1.
+Find Tribonacci Number
+Input: n = 5
+Output: 13
+Explanation: Each term is sum of previous three terms.
+Check if Number is Pronic
+Input: n = 12
+Output: True
+Explanation: 12 = 3 × 4 (product of consecutive integers).
+Find Sum of Reciprocals
+Input: n = 3
+Output: 1.833...
+Explanation: 1/1 + 1/2 + 1/3 = 11/6 ≈ 1.833.
+Check if Number is Automorphic
+Input: n = 25
+Output: True
+Explanation: 25² = 625 ends with 25.
+Find Digital Root
+Input: n = 123
+Output: 6
+Explanation: 1+2+3=6. Keep summing digits until single digit.
+Count Divisors of Factorial
+Input: n = 4
+Output: 8
+Explanation: 4! = 24, divisors: 1,2,3,4,6,8,12,24 (count = 8).
+Find Smallest Multiple
+Input: n = 3
+Output: 6
+Explanation: Smallest number divisible by 1,2,3 is 6.
+Check if Number is Kaprekar
+Input: n = 45
+Output: True
+Explanation: 45² = 2025, 20 + 25 = 45.
+
+// Check if Number is Square Number
+// Input: n = 16
+// Output: True
+// Explanation: 16 = 4². Use for loop to check.
+public class person {
+
+    public static void main(String[] args) {
+        int n = 16;
+        int sum = 0;
+        for (int i = 1; i <= n; i++) {
+            sum += i * i;
+        }
+        boolean isPrime = true;
+        System.out.println(isPrime);
+
+    }
+}

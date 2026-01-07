@@ -1,0 +1,431 @@
+//factorial of a number using recursion  
+public class Main {
+
+    public static int factorial(int number) {
+        if (number == 0) {//base case
+            return 1;
+        }
+        return number * factorial(number - 1);
+    }
+
+    public static void main(String[] args) {
+        int number = 5;
+        int result = factorial(number);
+        System.out.println("the factorial of " + number + " is " + result);
+    }
+}
+
+
+
+//factorial of a number using recursion  
+public class Main {
+
+    public static int factorial(int number) {
+        if (number>=6 ) {//base case
+            return 1;
+        }
+        return number * factorial(number + 1);
+    }
+
+    public static void main(String[] args) {
+        int number = 1;
+        int result = factorial(number);
+        System.out.println("the factorial of " + number + " is " + result);
+    }
+}
+
+
+//fibonacci of a number using recursion
+public class Main {
+
+    public static int fibonacci(int n) {
+        if (n == 0) {
+            return 0;
+        }
+        if (n == 1) {
+            return 1;
+        }
+        return fibonacci(n - 1) + fibonacci(n - 2);
+    }
+
+    public static void main(String[] args) {
+        int n = 5;
+        System.out.println("Fibonacci sequence is :");
+        for (int i = 0; i <= n; i++) {
+            System.out.print(fibonacci(i) + " ");
+        }
+    }
+}
+
+
+//fibonacci of a number using recursion in tree 
+public class Main {
+
+    public static int fibonacci(int n) {
+        if (n == 0) {
+            return 0;
+        }
+        if (n == 1) {
+            return 1;
+        }
+        return fibonacci(n - 1) + fibonacci(n - 2);
+    }
+
+    public static void main(String[] args) {
+        int n = 5;
+         System.out.print(fibonacci(n));
+         System.out.println(" the fibonacci of " + n );
+    }
+}
+
+
+//sum of digit using recursion
+public class Main {
+
+    public static int sumofdigit (int n){
+        if (n==0) {
+            return 0;
+        }
+        return(n%10)+sumofdigit(n/10);
+    }
+    
+    
+    
+    public static void main(String[] args) {
+        int n = 568;
+        int result = sumofdigit(n);
+        System.out.println("sum is : " + result);
+
+    }
+}
+
+
+//palindrome number using recursion
+public class Main {
+    public static int reverse (int num,int rev){
+        if (num==0) {
+            return rev;
+
+        }
+        int lastDigit=num%10;
+        rev=rev*10+lastDigit;
+        return reverse (num/10,rev);
+    }
+    
+    public static boolean ispalindrome(int number){
+        int reversed=reverse(number,0);
+        return number==reversed;
+
+    }
+
+    public static void main(String[] args) {
+        int number = 121;
+        System.out.println("original number is"+number);
+        if (ispalindrome(number)) {
+            System.out.println(number + " is palindrome");
+            
+        }else{
+            System.out.println(number+"is not palindrome");
+        }
+
+    }
+} 
+
+
+//perfect number using recursion 
+public class Main {
+    public static int sumofDigit(int number, int i){
+
+            if (number==i) {
+                return 0;
+            }
+            if (number%i==0) {
+                return i+sumofDigit(number, i+1);
+            }else{
+                return sumofDigit(number, i+1);
+            }
+            
+        }
+    
+    public static void main(String[] args) {
+        int number = 6;
+        int sum= sumofDigit(number,1);
+        if (sum==number) {
+            System.out.println(number + " it is a perfect number ");        
+        }else{
+            System.out.println(number + " it is not a perfect number");
+        }
+    }
+}
+//Perfect number using Recursion optimized
+
+public class Main {
+    public static int sumOfDivisors(int num,int i){
+        if (i==num/2) {
+            return num/2;
+            
+        }
+        if (num%i==0) {
+            return i+sumOfDivisors(num, i+1);
+            
+        }else{
+            return sumOfDivisors(num, i+1);
+        }
+
+    }
+
+    public static void main(String[] args) {
+        int number=28;
+        int sum=sumOfDivisors(number,1);
+        if (sum==number) {
+            System.out.println("It is a perfect Number");
+            
+        }else{
+            System.out.println("It is  not a perfect Number");
+            
+        }
+
+        
+    }
+
+    
+}
+
+
+
+
+//strong number using recursion
+public class Main {
+    public static int factorial(int number ){
+        if (number== 0 || number ==1) {
+            return 1;
+        }
+        return number*factorial(number-1);
+    }
+    public static int sumofdigit(int number){
+        if (number==0) {
+            return 0;
+        }
+        int digit=number%10;
+        return factorial(digit)+sumofdigit(number/10);
+    }
+
+    public static void main(String[] args) {
+        int number =145;
+        int result =sumofdigit(number);
+        if (number == result) {
+            System.out.println(number+ " it is a strong number");
+        }else{
+            System.out.println(number+ " it is not a strong number");
+        }
+    }
+}
+
+
+//Disarrium number using recursion
+public class Main {
+
+    public static int countDigits(int num){
+        if (num==0) {
+            return 0;
+            
+        }
+        return 1+ countDigits(num/10);
+    }
+
+    public static int power(int base,int exp){
+        if (exp==0) {
+            return 1;
+            
+        }
+        return base*power(base, exp-1);
+
+    }
+
+    public static int disarriumNumber(int num,int pos){
+        if (num==0) {
+            return 0;
+            
+        }
+        int digit=num%10;
+        int sum=power(digit, pos);
+        return sum+ disarriumNumber(num/10, pos-1);
+    }
+    public static void main(String[] args) {
+        int num=89;
+        int length=countDigits(num);
+        int sum=disarriumNumber(num, length);
+        if (sum==num) {
+            System.out.println("It is a Disarrium Number");
+            
+        }else{
+            System.out.println("It is not a Disarrium Number");
+        }
+    }
+}
+
+
+
+//Automorphic Number using Recursion
+public class Main {
+    public static boolean isAutomorphic(int number,int square){
+        if (number==0) {
+            return true;
+            
+        }
+        if (number%10 !=square%10) {
+            return false;
+            
+        }
+        return isAutomorphic(number/10, square/10);
+
+
+    }
+
+    public static void main(String[] args) {
+        int number=76;
+        int square=number*number;
+        boolean isAutomorphic=isAutomorphic(number,square);
+        if (isAutomorphic) {
+            System.out.println("It is an Automorphic Number");
+            
+        }else{
+            System.out.println("It is not an Automorphic Number");
+        }
+        
+    }
+    
+}
+
+//Harshad Number using Recursion
+
+public class Main {
+    public static int sumOfDigits(int num){
+        if (num==0) {
+            return 0;
+            
+        }
+        return (num%10) + sumOfDigits(num/10);
+    }
+
+    public static void main(String[] args) {
+        int number=18;
+        int sum=sumOfDigits(number);
+        if (number%sum==0) {
+            System.out.println("It is a harshad Number");
+            
+        }else{
+            System.out.println("It is not a harshad Number");
+        }
+        
+    }
+}
+
+
+
+//square pattern printing using recursion
+public class Main {
+
+    public static void printColumns(int col, int maxCol) {
+        if (col > maxCol) {
+            return;
+        }
+        System.out.print(" * ");
+        printColumns(col + 1, maxCol);
+    }
+
+    public static void printRows(int row, int maxRow, int maxCol) {
+        if (row > maxRow) {
+            return;
+        }
+        printColumns(1, maxCol);
+        System.out.println();
+        printRows(row + 1, maxRow, maxCol);
+    }
+
+    public static void main(String[] args) {
+        int rows = 3;
+        int cols = 3;
+        printRows(1, rows, cols);
+    }
+}
+
+
+//tringle pattern printing using recursion
+public class Main {
+    public static void printColumns(int col, int maxCol) {
+        if (col > maxCol) {
+            return;
+        }
+        System.out.print(" * ");
+        printColumns(col + 1, maxCol);
+    }
+
+    public static void printRows(int row, int maxRow) {
+        if (row > maxRow) {
+            return;
+        }
+        printColumns(1, row);
+        System.out.println();
+        printRows(row + 1, maxRow);
+    }
+
+    public static void main(String[] args) {
+        int rows = 5;
+        printRows(1, rows);
+    }
+}
+
+
+//inverted triangle by recursion
+public class Main {
+    public static void printColumns(int star){
+        if (star ==0) {
+            return;
+        }
+        System.out.print(" * ");
+        printColumns(star-1);
+    }
+    public static void printRows(int currentRows,int totalRows){
+        if (currentRows>totalRows) {
+            return;
+        }
+        printColumns(totalRows-currentRows);
+        System.out.println();
+        printRows(currentRows+1, totalRows);
+
+    }
+     public static void main(String[] args) {
+       int totalRows=5;
+       printRows(1, totalRows); 
+    }
+}
+
+
+
+//number tringle pattern printing using recursion
+public class Main {
+    public static void printColumns(int col, int maxCol) {
+        if (col > maxCol) {
+            return;
+        }
+        System.out.print( col+" ");
+        printColumns(col + 1, maxCol);
+    }
+
+    public static void printRows(int row, int maxRow) {
+        if (row > maxRow) {
+            return;
+        }
+        printColumns(1, row);
+        System.out.println();
+        printRows(row + 1, maxRow);
+    }
+
+    public static void main(String[] args) {
+        int noOfrows =5 ;
+        printRows(1, noOfrows);
+    }
+}
+
+

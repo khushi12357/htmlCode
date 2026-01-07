@@ -1,0 +1,146 @@
+//shiii hainn
+public static void main(String [] args){
+    System.out.println("khushi");
+} 
+
+
+
+
+
+///shii hainnn
+public static void main(String args[]){
+    System.out.println("khushi");
+} 
+
+
+
+
+//shiii hain
+public class Main {
+
+public static void main(String... args){
+    System.out.println("khushi");
+} 
+}
+
+
+
+//glt hain 
+public class Main {
+
+public static void main(String args...){
+    System.out.println("khushi");
+} 
+}
+
+
+
+Math
+two pointer 
+binarySearch
+prefix sum
+sliding window 
+number theory
+dfs
+hash table 
+dynamic programing 
+matrix 
+
+
+
+reverse array 
+third max number (414)
+moveZeroes (283)
+reverse/rotate array (189)
+sort colour (75)
+remove duplicate (26)
+removeDuplicates sort 2 (80)
+merge sorted array (88)
+fibonacii number (509)
+two sum (1)
+two sum2 (167)
+boats to save people (881)
+missing number (268)
+max subarray / kadens theorem(53)
+binary search (704)
+single number (136)
+search insert position (35)
+single element is sorted (540)yeah brut force method hain or ek or tarike se solve krte hain
+first nd last position of elements in sorted array (34)
+find peak element (162)
+search in a rotated array(33)
+container with most water (11)
+trap rain water(42)
+fist bad version (278)
+square root (69)
+guess no higher nd lower (374)
+
+wellfound 
+we work 
+
+class Solution {
+    public int upperbound(int nums[],int n,int target){
+        int ans = n ;
+        int si =0, ei= n-1;
+
+        while(si<= ei){
+            int mid =si+(ei-si)/2;
+
+            if(nums[mid]>=target){
+                ans = mid;
+                ei = mid -1;
+            }else {
+                si = mid+1;
+            }
+        }
+        return ans-1;
+    ]
+    public int lowerBound(int nums[],int n,int target){
+        int ans = n ;
+        int si =0, ei= n-1;
+
+        while(si<= ei){
+            int mid =si+(ei-si)/2;
+
+            if(nums[mid]<target){
+                ans = mid;
+                ei = mid -1;
+            }else {
+                si = mid+1;
+            }
+    }
+    public int[] searchRange(int[] nums,int target) {
+        int n = nums.length;
+        int ans1 = lowerBound(nums,n,target);
+        int ans2 = upperBound(nums,n,target);
+
+        if(ans1 == n || nums[ans1] != target) return new int []{-1,-1};
+        if(ans2 == n || nums[ans2] != target) return new int []{-1,-1};
+
+        
+        return new int []{ans1 , ans2};
+
+        }
+    }
+}
+
+move a zero 
+binarySearch
+reverse a number 
+
+insertion , deletion , swaping , copying 
+insertion in right side
+deletion in left side
+
+relative order mtb same direction(ek hi side pr point krna )
+in place : no extra space 
+55 tarike se print kr skte hain
+min bta deta h dono mainse kon chota hain 
+
+278 
+binary search :
+boundaries find
+value find 
+monotonic : increasinng order constraints 0<=2^31 <= n^2
+flor 2.367=2
+seal 2.67=3

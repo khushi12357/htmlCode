@@ -1,0 +1,2334 @@
+<!-- Tags detailed  -->
+<html>
+
+<head>
+    <title> First Page </title>
+</head>
+
+<body style="background-image: url('sunflower.jpeg');background-repeat:no-repeat; background-size:cover;">
+    <center>
+        <h1>Heyyyy India</h1>
+    </center>
+
+
+    <hr color="red" size="100" width="300" align="left">
+    <b>Honesty is the best policy</b><br>
+    <i>Khushi patle from bhopal</i><br>
+    <u>Coding Thinker</u>
+    <hr color="blue" size="100" width="200" align="right">
+
+    <img src="flower.1.png" height="300" width="400">
+    <marquee behaviou="alternate" direction="left" scrollamount="30" bgcolor="yellow">heyyy khushiii</marquee>
+</body>
+</html>
+
+
+
+<!-- ordered nd unordered list -->
+
+<html>
+    <head>
+        <meta name = "viewport" content="width=device-width,initial-scale=1">
+    </head>
+    <body>
+        <!-- <ul type="square"> -->
+            <ol type ="I" start="50">
+            <li>Html</li>
+            <li>CSS</li>
+            <li>Python</li>
+            <li>Java Script </li>
+            </ol>
+        <!-- </ul> -->
+    </body>
+</html>
+
+
+<!-- defination list -->
+<html>
+    <head>
+        <meta name = "viewport" content="width=device-width,initial-scale=1">
+    </head>
+    <body>
+        <dl>
+            <dt>Java Language</dt>
+            <dd> Java is a high level programming language and it is mostly used for apps development and all </dd>
+            
+        </dl>
+    </body>
+</html>
+
+
+
+
+<!-- different page linking -->
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+</head>
+
+<body>
+    <dl>
+        <dt>Java Language</dt>
+        <dd> Java is a high level programming language and it is mostly used for apps development and all </dd>
+        1- click here to open file:<a href="khushi.html"> khushi </a>
+        2- click here to open file:<a href="palak.html"> palak </a>
+    </dl>
+    </dl>
+</body>
+</html>
+
+
+
+
+
+<!-- same page linking -->
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+</head>
+
+<body>
+    <a href="#end of the page">click here </a> <br> <br>
+   1. What is Java? 
+1. What is Java, and how is it different from other programming languages like C++ or 
+Python? 
+2. Java is known as a “high-level” language. What does this mean? 
+3. Why is Java considered a general-purpose language? 
+4. Is Java compiled or interpreted? Explain your answer. 
+5. Java uses the phrase “Write Once, Run Anywhere.” What does this mean in a 
+technical sense? 
+6. What makes Java suitable for networked environments? 
+7. How does Java support distributed compu ng? 
+8. In what way is Java both a programming language and a pla orm? 
+9. Can you write a simple Java program that prints “Hello Java”? 
+10. Why is Java considered more secure than some other programming languages? 
+ 
+ 2. History and Evolu on of Java 
+11. Who invented Java and in which year? 
+12. What was Java originally called, and why was the name changed? 
+13. What was the mo va on behind the crea on of Java? 
+14. How did Java revolu onize programming in the 1990s? 
+15. What are the major differences between early versions of Java and the latest 
+version? 
+16. Why did Java become a popular language for enterprise and mobile development? 
+17. Explain how Java evolved from Oak to a widely used enterprise pla orm. 
+ 
+ 
+18. What are some key milestones in the history of Java development? 
+19. How has Oracle’s acquisi on of Sun Microsystems affected the Java ecosystem? 
+20. In what way has Java maintained relevance despite the rise of newer programming 
+languages? 
+ 
+ 3. Features of Java 
+21. Java is pla orm-independent. Explain how the JVM contributes to this. 
+22. What does it mean that Java is object-oriented? Provide an example. 
+23. How does Java ensure robustness in applica on development? 
+24. Explain how Java handles memory management automa cally. 
+25. What features of Java contribute to its security model? 
+26. Describe the portability of Java programs with a prac cal example. 
+27. What are some real-life scenarios where Java’s mul threading capability is 
+beneficial? 
+28. How does Java support high performance despite being an interpreted language? 
+29. Java is architecture-neutral. What does this mean and how is it achieved? 
+30. Which Java features make it ideal for building large-scale enterprise systems? 
+ 
+ 4. Types of Java Applica ons 
+31. What is a standalone applica on in Java? Give an example. 
+32. How do web applica ons differ from standalone applica ons in Java? 
+33. Explain how Java is used in developing enterprise-level applica ons. 
+34. What Java technologies are typically used for mobile applica on development? 
+35. Can you create a desktop GUI applica on using Java? If yes, which libraries are used? 
+36. Describe the role of Servlets and JSPs in Java web development. 
+37. What is the difference between Java ME and Android development? 
+38. Give an example of a real-world enterprise applica on developed in Java. 
+39. What Java technologies support RESTful API development? 
+40. How does Java support microservices architecture in enterprise applica ons? 
+5. Understanding the JDK, JRE, and JVM 
+41. What is the JVM, and what role does it play in Java’s pla orm independence? 
+42. Differen ate between the JDK and JRE with suitable examples. 
+43. What are the main component 
+1. What is Java? 
+1. What is Java, and how is it different from other programming languages like C++ or 
+Python? 
+2. Java is known as a “high-level” language. What does this mean? 
+3. Why is Java considered a general-purpose language? 
+4. Is Java compiled or interpreted? Explain your answer. 
+5. Java uses the phrase “Write Once, Run Anywhere.” What does this mean in a 
+technical sense? 
+6. What makes Java suitable for networked environments? 
+7. How does Java support distributed compu ng? 
+8. In what way is Java both a programming language and a pla orm? 
+9. Can you write a simple Java program that prints “Hello Java”? 
+10. Why is Java considered more secure than some other programming languages? 
+ 
+ 2. History and Evolu on of Java 
+11. Who invented Java and in which year? 
+12. What was Java originally called, and why was the name changed? 
+13. What was the mo va on behind the crea on of Java? 
+14. How did Java revolu onize programming in the 1990s? 
+15. What are the major differences between early versions of Java and the latest 
+version? 
+16. Why did Java become a popular language for enterprise and mobile development? 
+17. Explain how Java evolved from Oak to a widely used enterprise pla orm. 
+ 
+ 
+18. What are some key milestones in the history of Java development? 
+19. How has Oracle’s acquisi on of Sun Microsystems affected the Java ecosystem? 
+20. In what way has Java maintained relevance despite the rise of newer programming 
+languages? 
+ 
+ 3. Features of Java 
+21. Java is pla orm-independent. Explain how the JVM contributes to this. 
+22. What does it mean that Java is object-oriented? Provide an example. 
+23. How does Java ensure robustness in applica on development? 
+24. Explain how Java handles memory management automa cally. 
+25. What features of Java contribute to its security model? 
+26. Describe the portability of Java programs with a prac cal example. 
+27. What are some real-life scenarios where Java’s mul threading capability is 
+beneficial? 
+28. How does Java support high performance despite being an interpreted language? 
+29. Java is architecture-neutral. What does this mean and how is it achieved? 
+30. Which Java features make it ideal for building large-scale enterprise systems? 
+ 
+ 4. Types of Java Applica ons 
+31. What is a standalone applica on in Java? Give an example. 
+32. How do web applica ons differ from standalone applica ons in Java? 
+33. Explain how Java is used in developing enterprise-level applica ons. 
+34. What Java technologies are typically used for mobile applica on development? 
+35. Can you create a desktop GUI applica on using Java? If yes, which libraries are used? 
+36. Describe the role of Servlets and JSPs in Java web development. 
+37. What is the difference between Java ME and Android development? 
+38. Give an example of a real-world enterprise applica on developed in Java. 
+39. What Java technologies support RESTful API development? 
+40. How does Java support microservices architecture in enterprise applica ons? 
+5. Understanding the JDK, JRE, and JVM 
+41. What is the JVM, and what role does it play in Java’s pla orm independence? 
+42. Differen ate between the JDK and JRE with suitable examples. 
+43. What are the main componen1. What is Java? 
+1. What is Java, and how is it different from other programming languages like C++ or 
+Python? 
+2. Java is known as a “high-level” language. What does this mean? 
+3. Why is Java considered a general-purpose language? 
+4. Is Java compiled or interpreted? Explain your answer. 
+5. Java uses the phrase “Write Once, Run Anywhere.” What does this mean in a 
+technical sense? 
+6. What makes Java suitable for networked environments? 
+7. How does Java support distributed compu ng? 
+8. In what way is Java both a programming language and a pla orm? 
+9. Can you write a simple Java program that prints “Hello Java”? 
+10. Why is Java considered more secure than some other programming languages? 
+ 
+ 2. History and Evolu on of Java 
+11. Who invented Java and in which year? 
+12. What was Java originally called, and why was the name changed? 
+13. What was the mo va on behind the crea on of Java? 
+14. How did Java revolu onize programming in the 1990s? 
+15. What are the major differences between early versions of Java and the latest 
+version? 
+16. Why did Java become a popular language for enterprise and mobile development? 
+17. Explain how Java evolved from Oak to a widely used enterprise pla orm. 
+ 
+ 
+18. What are some key milestones in the history of Java development? 
+19. How has Oracle’s acquisi on of Sun Microsystems affected the Java ecosystem? 
+20. In what way has Java maintained relevance despite the rise of newer programming 
+languages? 
+ 
+ 3. Features of Java 
+21. Java is pla orm-independent. Explain how the JVM contributes to this. 
+22. What does it mean that Java is object-oriented? Provide an example. 
+23. How does Java ensure robustness in applica on development? 
+24. Explain how Java handles memory management automa cally. 
+25. What features of Java contribute to its security model? 
+26. Describe the portability of Java programs with a prac cal example. 
+27. What are some real-life scenarios where Java’s mul threading capability is 
+beneficial? 
+28. How does Java support high performance despite being an interpreted language? 
+29. Java is architecture-neutral. What does this mean and how is it achieved? 
+30. Which Java features make it ideal for building large-scale enterprise systems? 
+ 
+ 4. Types of Java Applica ons 
+31. What is a standalone applica on in Java? Give an example. 
+32. How do web applica ons differ from standalone applica ons in Java? 
+33. Explain how Java is used in developing enterprise-level applica ons. 
+34. What Java technologies are typically used for mobile applica on development? 
+35. Can you create a desktop GUI applica on using Java? If yes, which libraries are used? 
+36. Describe the role of Servlets and JSPs in Java web development. 
+37. What is the difference between Java ME and Android development? 
+38. Give an example of a real-world enterprise applica on developed in Java. 
+39. What Java technologies support RESTful API development? 
+40. How does Java support microservices architecture in enterprise applica ons? 
+5. Understanding the JDK, JRE, and JVM 
+41. What is the JVM, and what role does it play in Java’s pla orm independence? 
+42. Differen ate between the JDK and JRE with suitable examples. 
+43. What are the main component
+<h2> End of the document</h2>
+<a name ="end of the page"></a>
+</body>
+</html>
+
+
+
+<!-- maps showing in web page   -->
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+</head>
+
+<body>
+   <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d29328.155759379217!2d77.4320300769363!3d23.242378557270662!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1scoding%20thinker!5e0!3m2!1sen!2sin!4v1763809642109!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</body>
+
+</html>
+
+
+
+<!-- video showing in web page   -->
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+</head>
+
+<body>
+<iframe width="928" height="522" src="https://www.youtube.com/embed/drkOBuiGPCM" title="Old MacDonald Song with Safari Animals | Lalafun Nursery Rhymes &amp; Kids Songs" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</body>
+
+</html>
+ 
+
+
+
+<!-- website adding in web page   -->
+
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+</head>
+
+<body>
+    
+    <b><center><h1>Movies Genres</h1></center></b>
+
+    <br>1- click here to open file:<a href="Action Movie.html"> Action Movie </a><br>
+    <br>2- click here to open file:<a href="Romcom Movie.html"> Romcom Movie </a><br>
+    <br>3- click here to open file:<a href="Horror Movie.html"> Horror Movie </a><br>
+    <br>4- click here to open file:<a href="Comedy Movie.html"> Comedy Movie </a><br>
+    <br>5- click here to open file:<a href="Cartoon Movie.html"> Cartoon Movie </a><br>
+
+</body>
+
+</html>
+ 
+ 1 action movies 
+
+ <html>
+
+<head>
+    <title> First Page </title>
+</head>
+
+<body style="background-image: url('action.jpeg');background-repeat:no-repeat; background-size:cover;">
+    
+    <center><h1>Action Movie</h1></center>
+        <ul type="circle">
+             
+            <li>KFG chapter 2</li>
+            <li>Singham Returns</li>
+            <li>Bodygaurd</li>
+            <li>Dabangg</li>
+            <li>An action hero</li>
+            
+        </ul>
+    </body>
+</html>
+
+2 romcom movies 
+
+<html>
+
+<head>
+    <title> First Page </title>
+</head>
+
+<body style="background-image: url('romcom.png');background-repeat:no-repeat; background-size:cover;">
+    
+    <center><h1>Romcom Movie</h1></center>
+        <ul type="disc">
+             
+            <li>Kuch kuch hota hain</li>
+            <li>Yeah jawani hain deewani</li>
+            <li>Lukka chuppi</li>
+            <li>Shubh mangal zyada saavdhan</li>
+            <li>Jab we met</li>
+            
+        </ul>
+    </body>
+</html>
+
+3 horror movies 
+
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+</head>
+
+<body style="background-image: url('horror2.jpeg');background-repeat:no-repeat; background-size:cover;">
+
+    <center>
+        <h1>Horror Movie</h1>
+    </center>
+    
+        <ul type="square">
+            <li>The conjuring</li>
+            <li>Muniya</li>
+            <li>Stree</li>
+            <li>Thamma</li>
+            <li>Bhool bhulaiyaa 3 </li>
+
+        </ul>
+</body>
+
+</html>
+
+4 comedy movies 
+
+<html>
+
+<head>
+    
+</head>
+
+<body style="background-image: url('comedy.jpeg');background-repeat:no-repeat; background-size:cover;">
+    
+    <center><h1>Comedy Movie</h1></center>
+
+        <ul type="square">
+             
+            <li>Housefull 5</li>
+            <li>3 Idiots</li>
+            <li>Dhamaal</li>
+            <li>Entertainment</li>
+            <li>Desi boy</li>
+            
+        </ul>
+</html>
+
+5 cartoon movies 
+
+<html>
+
+<head>
+    <title> First Page </title>
+</head>
+
+<body style="background-image: url('cartoon.jpeg');background-repeat:no-repeat; background-size:cover;">
+    
+    <center><h1>Cartoon Movie</h1></center>
+        <ul type="disc">
+             
+            <li>Tom And Jerry</li>
+            <li>The Shinchan</li>
+            <li>Monkey And The Trunk </li>
+            <li>Zootopia</li>
+            <li>Motu Patlu Adventure</li>
+            
+        </ul>
+    </body>
+</html>
+
+
+
+
+// subscript or super tag 
+<html>
+    <head>
+        <title> first page </title>
+        
+    </head>
+    <body>
+        A<sup>2</sup>+B<sup>2</sup>+ 2AB <br> <br>
+
+        H<sub>2</sub>SO<sub>4</sub>
+        
+    </body>
+</html>
+
+
+
+
+// table making simple
+
+    <table border = 2 bordercolor="Pink" height=100 width=200 cellspacing=10>
+    <table border = 2 bordercolor="Pink" height=100 width=200 bgcolor="red">
+    <table border = 2 bordercolor="Pink" height=100 width=200 background="action.jpeg">
+
+<html>
+
+<head>
+    <title> first page </title>
+
+</head>
+
+<body>
+    <table border = 2 bordercolor="black" height=100 width=200>
+        <!--  -->
+        <!-- cellspacing used for making block in the table -->
+
+    <tr align = center bgcolor=purple>
+        <th>Name</th>
+        <th>Class</th>
+        <th>Marks</th>
+    </tr>
+
+    <tr align = center bgcolor=blue>
+        <td>Khushi</td>
+        <td>3rd year</td>
+        <td>7.4 cgpa</td>
+    </tr>
+
+    <tr align = center bgcolor=yellow>
+        <td>Muskan</td>
+        <td>2nd year</td>
+        <td>7.3 cgpa</td>
+    </tr>
+</table>
+</body>
+
+</html>
+
+
+
+// table creating by parts
+<html>
+
+<head>
+    <title> first page </title>
+
+</head>
+
+<body>
+    <table border = 2 bordercolor="black" height=200 width=300>
+        <!--  -->
+        <!-- cellspacing used for making block in the table -->
+
+    <tr align = center bgcolor=purple>
+        <th rowspan=2>Name</th>
+        <th colspan=4>Subject</th>
+        <th rowspan=2>Total</th>
+    </tr>
+
+    <tr align = center bgcolor=blue>
+        <th>hindi</th>
+        <th>maths</th>
+        <th>english</th>
+        <th>science</th>
+    </tr>
+
+    <tr align = center bgcolor=yellow>
+        <th>khushi</th>
+        <th>45</th>
+        <th>49</th>
+        <th>44</th>
+        <th>40</th>
+        <th>450</th>
+
+    </tr>
+</table>
+</body>
+
+</html>
+
+
+
+// example table : 1
+<html>
+
+<head>
+    <title> first page </title>
+
+</head>
+
+<body>
+        <table border = 2 bordercolor="black" height=100 width=200>
+
+    <tr align = center bgcolor=blue>
+        <th colspan=2>header</th>
+    </tr>
+
+    <tr align = center bgcolor=yellow>
+        <th colspan =2>nav</th>
+    </tr>
+
+    <tr align = center bgcolor=pink>
+        <td>section</td>
+        <td rowspan=2>Aside</td>
+        
+    </tr>
+
+    <tr align = center bgcolor=red>
+        <th>Article</th>
+    </tr>
+
+    <tr align = center bgcolor=grey>
+        <td colspan=2>footer</td>
+    </tr>
+
+
+</table>
+</body>
+
+</html>
+
+
+// adding sound and video in the web 
+<html>
+
+<head>
+    <title> first page </title>
+
+</head>
+
+<body>
+        <audio controls>
+            <source src="sound.mp3"> 
+            <!-- sound name  -->
+             your browser does not support the audio tag
+        </audio>
+
+        <video width="320" height="240" controls>
+            <source src="https://youtu.be/Db_s0IdsbEc?list=RDDb_s0IdsbEc.mp4" >
+            your browser does not support the video  tag
+        </video>
+</body>
+
+</html>
+
+
+// example table : 2
+<html>
+    <head>
+
+    </head>
+
+<body>
+        <table border = 2 bordercolor="black" height=100 width=300>
+            <tr>
+                <td>A</td>
+                <td>B</td>
+                <td>C</td>
+                <td>D</td>
+                <td>C</td>
+                <td>D</td>
+            </tr>
+
+            <tr>
+                <td colspan=2>111</td>
+                <td colspan=3>222</td>
+                <td colspan=1>333</td>
+             </tr>
+
+             <tr>
+                <td colspan=1>000</td>
+                <td colspan=4>999</td>
+                <td colspan=1>000</td>
+             </tr>
+
+             <tr>
+                <td colspan=1>X</td>
+                <td colspan=4></td>
+                <td colspan=1>Y</td>
+             </tr>
+
+              <tr>
+                <td>A</td>
+                <td>B</td>
+                <td>C</td>
+                <td>D</td>
+                <td>C</td>
+                <td>D</td>
+            </tr>
+        </table>
+</body>
+</html>
+
+
+<html>
+    <head>
+        <body>
+            <hr>
+            <h1><center> Application form</center></h1>
+            <hr>
+
+            <form>
+                Gender : <input type ="radio" name=x> Male <input type=radio name=x> Female
+            </form>
+        </body>
+    </head>
+</html>
+
+
+
+<html>
+<head>
+
+<body>
+    <hr>
+    <h1>
+        <center> Application form</center>
+    </h1>
+    <hr>
+
+    <form>
+        <input type=textbox value="hello india" disabled>
+        <input type=textbox required>
+        <input type=textbox autofocus>
+        <input type=textbox hidden>
+        <!-- hidden used in javascript -->
+
+    </form>
+</body>
+</head>
+
+</html>
+
+
+
+
+<html>
+
+<head>
+
+<body>
+    <hr>
+    <h1>
+        <center> Application form</center>
+    </h1>
+    <hr>
+
+    <form>
+
+        <input type=textbox value="name">
+
+
+        <input type=textbox value="hello india" disabled>
+        <input type=textbox required>
+        <input type=textbox autofocus>
+        <input type=textbox hidden>
+        <!-- hidden used in javascript -->
+
+        Address : 
+        <textarea cols =5 rows =5></textarea>
+
+        <!-- for button -->
+         <input type="submit">
+         <input type="reset">
+
+         <input type=button value=cancel>
+         <button> Save </button>
+
+    </form>
+</body>
+</head>
+
+</html>
+<html>
+
+
+
+
+<head>
+
+<body>
+    <hr>
+    <h1>
+        <center> Application form</center>
+    </h1>
+    <hr>
+
+    <form>
+
+        Name :
+        <input type=</textbox>
+
+        <input type=textbox value="name">
+
+
+        <input type=textbox value="hello india" disabled>
+        <input type=textbox required>
+        <input type=textbox autofocus>
+        <input type=textbox hidden>
+        <!-- hidden used in javascript -->
+
+        Address : 
+        <textarea cols =5 rows =5></textarea>
+
+        <!-- for button -->
+         <input type="submit">
+         <input type="reset">
+
+         <input type=button value=cancel>
+         <button> Save </button>
+
+         City :
+         <select size =2>
+            <!-- size used for showing only 2 city -->
+            <option>Select a city</option>
+
+            <option>Kanpur</option>
+            <option>Bhopal</option>
+            <!-- <option Selected>Bhopal</option> -->
+            <option>dehradun</option>
+            <option>lucknow</option>
+            </select>
+
+            <input type="month">
+            <input type="date">
+            <input type="color">
+            <input type="file">
+            <input type="time">
+            <input type="number">
+
+    </form>
+</body>
+</head>
+
+</html>>
+
+
+
+// (khushi) Application form
+<html>
+
+<head>
+
+<body>
+    <hr>
+    <h1>
+        <center> Application form</center>
+    </h1>
+    <hr>
+
+    <form>
+
+        <!-- <label for="usr">Name : </label><input type="textbox" name="usr"> -->
+        Candidate Serial : 
+        <input type=</textbox>
+
+        <br>
+        
+        <br>Candidate Name : 
+        <input type="textbox" size="1"><input type="textbox" size="1"><input type="textbox" size="1"><input type="textbox" size="1"><input type="textbox" size="1"><input type="textbox" size="1"><input type="textbox" size="1"><input type="textbox" size="1">
+    
+        
+        
+
+        <br>
+
+        <br>Father's Name :
+        <input type="textbox" placeholder="Enter your father name" size="52">
+
+        <br>
+
+        <br>Mother's Name :
+        <input type="textbox" placeholder="Enter your mother name" size="52">
+
+        <br>
+
+        <br>Permanent Address :
+        <textarea ></textarea>
+
+        <br>
+
+        <br>city :
+        <select size =2>
+             <option>dehradon</option>
+            <option>kanpur</option>
+        </select>
+
+        <br>
+
+        <br>Email :
+        <input type="textbox" placeholder="Enter your Email" > 
+
+        <br>
+
+        <!-- <input type=password maxlength=8> -->
+        <br>Password :
+        <input type="textbox" placeholder="Enter your Password" > 
+
+        <br>
+
+        <br>Gender :
+        <input type ="radio" name=x> Male <input type=radio name=x> Female
+
+        <br>
+
+        <br>DOB :
+            <input type="date">
+          
+        <br>
+
+        <br>DOJ :
+        <input type="month">
+
+        <br>
+
+        <br>Qualfication : 
+         &nbsp<input type="checkbox"> MCA <br>
+         &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp<input type="checkbox"> B.tech <br>
+         &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp<input type="checkbox"> MBA <br>
+
+        <br>
+
+     Documents : 
+     <input type="file">
+     &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp <input type="button" value="Send">
+     &nbsp &nbsp<input type="button" value="Clear">
+     &nbsp &nbsp <input type="button" value="Cancel">
+
+
+    </form>
+</body>
+</head>
+
+
+
+// (sakshii)APPLICATION FORM
+</html>>
+
+<!-- used label tag for chrome to understand output main koi differnce nhi ayya used most in java -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        Candidate serial : 
+        <input type="number"> <br><br>
+        Candidate Name :
+        <input type="" size="1" maxlength="1"><input type="" size="1" maxlength="1"><input type="" size="1" maxlength="1"><input type="" size="1" maxlength="1"><input type="" size="1" maxlength="1"><input type="" size="1" maxlength="1"><input type="" size="1" maxlength="1"><input type="" size="1" maxlength="1"><input type="" size="1" maxlength="1"><br><br>
+        Father's Name :  &nbsp; &nbsp;
+        <input type="textbox" placeholder="Enter your father name" size="52"> <br><br>
+        Mother's Name :  &nbsp;
+        <input type="textbox" placeholder="Enter your Mother name" size="52"> 
+        <br><br>
+
+        Permanent address : <textarea> </textarea> <br><br>
+        City :  &nbsp; &nbsp; &nbsp; &nbsp;
+    <select size="2">
+        <option>Select a city</option>
+        <option>Bhopal</option>
+        <option>Kanpur</option>
+        <option>Dehradun</option>
+        <option>Manali</option>
+
+    </select> <br><br>
+
+    Email :  &nbsp  &nbsp &nbsp   <input type="textbox" placeholder="Enter your Email"><br><br>
+    Password : <input type="password" placeholder="Enter your Password"> <br><br>
+
+    Gender :  &nbsp;
+                <input type="radio" name="x"> Male <input type="radio" name="x"> Female  <br><br>
+
+    DOB :  &nbsp;  &nbsp;  &nbsp;  &nbsp;<input type="date"> <br><br>
+
+    DOJ :  &nbsp;  &nbsp;  &nbsp;  &nbsp;<input type="month"> <br><br>
+
+    
+        Qualification : 
+         &nbsp<input type="checkbox"> MCA <br>
+        &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp<input type="checkbox"> B.tech <br>
+         &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp<input type="checkbox"> MBA <br>
+
+    <br><br>
+
+    Documents : <input type="file">
+     &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp <input type="button" value="Send">
+     &nbsp &nbsp<input type="button" value="Clear">
+     &nbsp &nbsp <input type="button" value="Cancel">
+
+    </form>
+</body>
+</html>
+
+    
+
+
+
+
+<html>
+
+<head>
+
+<body>
+    <hr>
+    <h1>
+        <center> Application form</center>
+    </h1>
+    <hr>
+
+    <form>
+
+        <fieldset>
+            <legend>Information:</legend>
+            
+            <label for="fname">First name:</label>
+            <input type="text" name="fname"> <br><br>
+
+            <label for="lname">Last name:</label>
+            <input type="text" name="lname"> <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" name="email"> <br><br>
+
+            <label for="birthday">Birthday:</label>
+            <input type="date" name="birthday"> <br><br>
+            
+            <input type="Button" value="Submit">
+
+        </fieldset>
+
+    
+    </form>
+</body>
+</head>
+
+</html>>
+
+
+
+<!-- used tags  -->
+
+<html>
+
+<head>
+
+<body>
+
+    <form>
+        <!-- inline tags  -->
+           <span>hello india</span> 
+           thank uhhh
+
+        <!-- block level tags  -->
+          <p>hello world</p>
+           thank uhh
+    </form>
+
+</body>
+</head>
+
+</html>>
+
+<!-- used label tag for chrome to understand output main koi differnce nhi ayya used most in java -->
+
+
+
+<!-- semantic tags  -->
+
+<html>
+
+<head>
+
+<body>
+
+    Details tag : 
+    <h1>What is computer</h1>
+
+    <details>
+        <summary>Definition</summary>
+        <p>Computer is a electronic device which  is derived from human intilligence.It accpects raw facts nd figures nd convert it into meaningful information.</p>
+    </details>
+
+    <h2>Figure And Figcaption</h2>
+    <figure>
+        <img src ="cartoon.jpeg" alt="Carrtoon" style="width:100%">
+        <figcaption>Figure.1 : funny cartoon </figcaption>
+    </figure>
+
+    <h2>Progress bar:</h2>
+
+    <label for = "file"> Progress Bar : </label>
+    <progress id ="file" value="52" max="100"></progress>
+    
+</body>
+</head>
+
+</html>>
+
+
+
+
+
+<!-- semantic tags  -->
+//1st file (tutorial.html) 
+<html>
+<META HTTP-EQUIV="REFRESH" CONTENT="4;URL=file.html"> 
+
+<head>
+
+<body>
+
+    Details tag : 
+    <h1>What is computer</h1>
+
+    <details>
+        <summary>Definition</summary>
+        <p>Computer is a electronic device which  is derived from human intilligence.It accpects raw facts nd figures nd convert it into meaningful information.</p>
+    </details>
+
+    <h2>Figure And Figcaption</h2>
+    <figure>
+        <img src ="cartoon.jpeg" alt="Carrtoon" style="width:100%">
+        <figcaption>Figure.1 : funny cartoon </figcaption>
+    </figure>
+
+    <h2>Progress bar:</h2>
+
+    <label for = "file"> Progress Bar : </label>
+    <progress id ="file" value="52" max="100"></progress>
+    
+</body>
+</head>
+</html>
+
+
+//2nd file (file.html)
+<html>
+    <META HTTP-EQUIV="REFRESH" CONTENT="3;URL=webdev.html"> 
+
+<head>
+
+<body>
+
+    <form>
+        <!-- inline tags  -->
+           <span>hello india</span> 
+           thank uhhh
+
+        <!-- block level tags  -->
+          <p>hello world</p>
+           thank uhh
+    </form>
+
+</body>
+</head>
+</html>
+
+
+//3rd file (webdev.html)
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <META HTTP-EQUIV="REFRESH" CONTENT="4;URL=tutorial.html"> 
+
+</head>
+
+<body>
+    
+    <b><center><h1>Movies Genres</h1></center></b>
+
+    <br>1- click here to open file:<a href="Action Movie.html"> Action Movie </a><br>
+    <br>2- click here to open file:<a href="Romcom Movie.html"> Romcom Movie </a><br>
+    <br>3- click here to open file:<a href="Horror Movie.html"> Horror Movie </a><br>
+    <br>4- click here to open file:<a href="Comedy Movie.html"> Comedy Movie </a><br>
+    <br>5- click here to open file:<a href="Cartoon Movie.html"> Cartoon Movie </a><br>
+
+</body>
+</html>
+ 
+
+
+
+ // CSS CODE 
+ 
+<html>
+
+<head>
+</head>
+<body>
+
+    <p style="color:red;font-size:40px;background-color:yellow;border:2px solid blue"> Hey India</p>
+
+    <div style="height:50px;width:50px;border:2px solid blue;background-color:yellow;border-radius:20px;padding:50px;margin-left:200px">Hey India</div>
+
+</body>
+
+</html>
+
+
+<!-- parent div with 2 child div -->
+
+<html>
+
+<head>
+</head>
+<body>
+
+    <!-- parent div -->
+<div style="height:150px;border:2px solid black;width:350px;padding:50px;background-color:pink;border-radius:10px">
+
+    <!-- //child div -->
+    <div style="height:50px;width:50px;border:2px solid blue;padding:50px;color:red font-size:20px;float:left;background-color:white;border-radius:10px">Hey</div>
+
+    <!-- //child div -->
+    <div style="height:50px;width:50px;border:2px solid red;padding:50px;color:red font-size:20px;float:left;background-color:white;margin-left:40px;border-radius:10px">India</div>
+
+    </div>
+</body>
+
+</html>
+
+
+<!-- parent div with 2 parent nd 4 child div -->(inline css)
+
+<!-- parent div with 2 child div --> (internal css)
+
+<html>
+
+<head>
+
+<body>
+    <!--super parent div  -->
+    <div style="height: 275px;border:3px solid purple;width: 950px;padding:50px">
+    <!-- parent div -->
+    <div style="height:150px;border:2px solid black;width:350px;padding:50px;background-color:pink;border-radius:10px;float:left">
+
+    <!-- child div -->
+    <div style="height:50px;width:50px;border:2px solid blue;padding:50px;color:red font-size:20px;float:left;background-color:white;border-radius:10px">Hey</div>
+
+    <!-- child div -->
+    <div style="height:50px;width:50px;border:2px solid red;padding:50px;color:red font-size:20px;float:left;background-color:white;margin-left:40px;border-radius:10px">India</div>
+
+    </div>
+
+    <!-- parent div -->
+    <div style="height:150px;border:2px solid green;width:350px;padding:50px;background-color:red;border-radius:10px;float-left;margin-left:20px;float:left;">
+
+    <!-- child div -->
+    <div style="height:50px;width:50px;border:2px solid blue;padding:50px;color:red font-size:20px;float:left;background-color:white;border-radius:10px">Hey</div>
+
+    <!-- child div -->
+    <div style="height:50px;width:50px;border:2px solid yellow;padding:50px;color:red;font-size:20px;float:left;background-color:white;margin-left:40px;border-radius:10px">India</div>
+
+    </div>
+</body>
+
+</html>
+
+
+<!-- parent div with 2 child div --> (internal css)
+
+<html>
+
+<head>
+    <style>
+        #superParent{height:275px;border:3px solid purple;width:950px;padding:50px}
+        #Parent1{height:150px;border:2px solid black;width:350px;padding:50px;background-color:pink;border-radius:10px;float:left}
+        #Child1{height:50px;width:50px;border:2px solid blue;padding:50px;color:red font-size:20px;float:left;background-color:white;border-radius:10px}
+        #Child2{height:50px;width:50px;border:2px solid red;padding:50px;color:red font-size:20px;float:left;background-color:white;margin-left:40px;border-radius:10px}
+        #Parent2{height:150px;border:2px solid green;width:350px;padding:50px;background-color:red;border-radius:10px;float-left;margin-left:20px;float:left}
+        #Child3{height:50px;width:50px;border:2px solid blue;padding:50px;color:red font-size:20px;float:left;background-color:white;border-radius:10px}
+        #Child4{height:50px;width:50px;border:2px solid yellow;padding:50px;color:red;font-size:20px;float:left;background-color:white;margin-left:40px;border-radius:10px}
+  </style>
+
+</head>
+<body>
+    <!--super parent div  -->
+    <div id="superParent">
+    <!-- parent div -->
+    <div id="Parent1">
+
+    <!-- child div -->
+    <div id="Child1">Hey</div>
+    <!-- child div -->
+    <div id="Child2">India</div>
+
+    </div>
+
+    <!-- parent div -->
+    <div id="Parent2">
+    <!-- child div -->
+    <div id="Child3">Hey</div>
+
+    <!-- child div -->
+    <div id="Child4">India</div>
+
+    </div>
+</body>
+
+</html>
+
+
+
+//example 1
+
+<html>
+
+<head>
+     <style>
+        #mainpart{height:1399px;width:1245px;background-color:green;padding:10px;position:absolute;left:0;top:0;}
+    </style>
+</head>
+<body>
+
+    <div Id="mainpart">
+        <div style="height:2px;width:1300x;background-color:purple;padding:30px"></div>
+        <br>
+        <div style="height:4px;width:355px;background-color:red;padding:30px;float:left;"></div>
+        
+        <div style="height:4px;width:355px;background-color:blue;padding:30px;float:left;"></div>
+        
+        <div style="height:4px;width:355px;background-color:white;padding:30px;float:left;"></div>
+        <br>
+        <br>
+        <div style="height:4px;width:562.50px;background-color:yellow;padding:30px;float:left;"></div>
+        <br>
+        <div style="height:4px;width:562.50px;background-color:white;padding:30px;float:left;"></div>
+    
+
+</body>
+
+</html>
+
+
+example2
+<html>
+
+<head>
+     <style>
+    </style>
+</head>
+<body>
+<div style="height:250px;width:250px;font-size:21px;text-align:center;background-color:rgb(92, 128, 0);margin-left:400px;padding:90px;background-image: html.webp"> HTML Course for Beginners </div>
+   
+</body>
+
+</html>
+
+
+
+
+//paralax effect
+<html>
+
+<head>
+     <style>
+        html,body{
+            height: 100%;
+        }
+        .parallax{
+            height: 100%;
+        
+            background-image: url(romcom.png);
+            background-attachment: fixed;
+            
+        }
+        .parallax1{
+            height: 100%;
+        
+            background-image: url(b.jpg);
+            background-attachment: fixed;
+            
+        }
+         .parallax2{
+            height: 100%;
+        
+            background-image: url(a.jpg);
+            background-attachment: fixed;
+            
+        }
+    </style>
+</head>
+<body>
+    <div class = "parallax"></div>
+    <div style="height:400px;background-image: url(icon.webp);"></div>
+    <div class="parallax1"></div>
+    <div style="height:400px;background-image: url(sunflower.jpeg);"></div>
+    <div class="parallax2"></div>
+
+
+</body>
+
+</html>
+
+
+//linkinggg
+<html>
+
+<head>
+     <title>link</title>
+     <link rel="stylesheet" href="tutorial.css">
+
+</head>
+<body>
+   <h1 class = "a1">hey india</h1>
+
+   <p class = "a2">hey khushi</p>
+
+   <h2 class = "a3">hello guys</h2>
+
+   <h3 class ="a1">heiiii monika</h3>
+
+   <h4 class ="a2"> heloooo mr </h4>
+
+</body>
+
+</html>
+
+//css file banayi style likho 
+.a1{
+            color :blueviolet;
+            background-color: pink;
+            
+        }
+         .a2{
+            color :red;
+            background-color: green;
+            font-size:40px;
+            border : 2px solid pink;
+
+            
+        }
+        .a3{
+            color :yellow;
+            background-color: blue;
+            
+            border : 2px solid orange;
+
+            
+        }
+
+        *{border : 2px solid black}
+
+
+//margin overview
+<html>
+
+<head>
+     <title>link</title>
+     <link rel="stylesheet" href="tutorial.css">
+
+</head>
+<body>
+    <div id="xyz"></div>
+    <div id ="abc"></div>
+    <div id ="pqr"></div>
+
+   
+
+</body>
+
+</html>          
+//css
+html,body{margin:0;padding:0;}
+
+#xyz{
+    height:200px;width:300px;background-color: rebeccapurple;margin-top: 100px;margin-left: 100px;float:left;
+}
+#abc{
+    height:200px;width:200px;background-color: red;float:left;
+
+}
+#pqr{
+     height:200px;width:200px;background-color: yellow;margin-top: 300px;
+
+}
+
+//inspect code 
+<html>
+
+<head>
+     <title>link</title>
+     <link rel="stylesheet" href="tutorial.css">
+
+</head>
+<body>
+    <div id="xyz"></div>
+    
+</body>
+
+</html>      
+//css
+html,body{margin:0;padding:0;}
+
+#xyz{
+    height:200px;width:300px;background-color: rebeccapurple;margin: 100px 200px;margin-left: 100px;float:left;
+}
+
+
+
+<html>
+
+<head>
+     <style>
+        #mainpart{height:1399px;width:1245px;background-color:green;padding:10px;position:absolute;left:0;top:0;}
+    </style>
+</head>
+<body>
+
+    <div Id="mainpart">
+        <div style="height:2px;width:1300x;background-color:purple;padding:30px"></div>
+        <br>
+        <div style="height:4px;width:355px;background-color:red;padding:30px;float:left;"></div>
+        
+        <div style="height:4px;width:355px;background-color:blue;padding:30px;float:left;"></div>
+        
+        <div style="height:4px;width:355px;background-color:white;padding:30px;float:left;"></div>
+        <br>
+        <br>
+        <div style="height:4px;width:562.50px;background-color:yellow;padding:30px;float:left;"></div>
+        <br>
+        <div style="height:4px;width:562.50px;background-color:white;padding:30px;float:left;"></div>
+    
+
+</body>
+
+</html
+
+
+
+<!-- Requirement  -->
+ <!-- landing page (heading (madhya pradesh tourism) h6(5 name of touurism city ) h5(image height nd width 150 px) 2 picture pararll h4 (contact us footer website color change )center mai name ) -->
+
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <style>
+    
+  
+      h1{
+         background-color:rgb(144, 144, 13);
+         border-radius: 10px;
+
+
+      }
+        .Navbar {
+         display: flex;
+         align-items: center;
+         background-color: #b38a8a;
+         box-shadow: 0 2px 10px rgba(86, 70, 70, 0.1);
+         position: sticky;
+         top: 0;
+      
+}
+      .Navlink {
+         display: flex;
+         list-style: none;
+         gap: 7rem;
+
+      }
+      
+      #A1{
+         font-size: 30px;
+         background-color: rgb(144, 91, 195);
+         border: 10;
+         border: 2px solid black;
+         border-radius: 10px;
+         
+      }
+      #A2{
+         font-size: 30px;
+         background-color: rgb(126, 123, 168);
+         border: 10;
+         border: 2px solid black;
+         border-radius: 10px;
+
+         
+      }
+
+      #A3{
+         font-size: 30px;
+         background-color: rgb(144, 139, 200);
+         border: 10;
+         border: 2px solid black;
+         border-radius: 10px;
+
+      }
+      #A4{
+         font-size: 30px;
+         background-color: rgb(156, 154, 181);
+         border: 10;
+         border: 2px solid black;
+         border-radius: 10px;
+
+      }
+      #A5{
+         font-size: 30px;
+         background-color: rgb(119, 117, 156);
+         border: 10;
+         border: 2px solid black;
+         border-radius: 10px;
+
+      }
+         img{
+            height: 350px;
+            width:350px;
+            margin-right: 30px;
+            border-radius: 10px;
+
+         }
+         h4{
+            background-color:rgb(107, 231, 231) ;
+            color: black;
+         }
+      
+      
+    </style>
+ </head>
+ <body style="background-color: pink;">
+
+   
+
+   <center><h1>Madhya Pradesh Tourism</h1></center> 
+    <nav class="Navbar">
+   <ul class="Navlink">
+      <li>Home</li>
+      <li>Service</li>
+      <li>Portfolio</li>
+      <li>Contact</li>
+      <li>Location</li>
+      <li>Ticket</li>
+      <li>Distance</li>
+  </ul>
+</nav>
+
+   <h5 id="A1">Bhopal</h5>
+      <img src="bhopal.jpg">
+      <p>The Bhopal Knowledge & AI City is an upcoming flagship project, announced in late 2025 by the Madhya Pradesh government, intended to transform Bhopal into India's largest innovation and technology hub.</p>
+      <img src="https://i.pinimg.com/originals/b4/26/de/b426de7181de6aaa609e113dd2f76de4.gif">
+
+    <h5 id="A2">Indore</h5>
+      <img src="indore.webp">
+
+    <h5 id="A3">Jabalpur</h5>
+      <img src="jabalpur.avif">
+
+    <h5 id="A4">Chindwara</h5>
+    <img src="chindwara.jpg">
+
+    <h5 id="A5">Seoni</h5>
+    <img src="seoni.jpg">
+
+
+
+    <center><h4>Contact us : 34487-53488</h4></center>
+ </body>
+ </html>
+
+
+
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madhya Pradesh</title>
+</head>
+
+<body>
+    <div>
+        <div>
+            <h1><b>Welcome to Madhya Pradesh</b></h1>
+            <h2><b>-Incredible Heart of India</b></h2>
+        </div>
+        <div>
+            <details>
+                <summary>About Madhya Pradesh</summary>
+                <p>Madhya Pradesh, aptly known as the "Heart of Incredible India" due to its central location, is a
+                    diverse state blending rich history, vibrant culture, and abundant wildlife. It features three
+                    UNESCO World Heritage sites—the Khajuraho temples, Sanchi Stupa, and Bhimbetka Rock Shelters—along
+                    with major tiger reserves like Kanha and Bandhavgarh, earning it the title of "Tiger State of
+                    India". </p>
+            </details>
+        </div>
+        <br>
+        <div>
+            <nav>Home</nav>
+            <br>
+            <nav>Places to Visit</nav>
+            <br>
+            <nav>Hotels</nav>
+            <br>
+            <nav>Explore</nav>
+        </div>
+        <div>
+            <h2><b><u>Let's Explore Madhya Pradesh Tourism </u></b></h2>
+        </div>
+    </div>
+    <div>
+        <h3><b>1.Bhopal Tourism</b></h3>
+        <h2>Places to Visit in Bhopal: </h2>
+
+    </div>
+    <div>
+        <details>
+            <summary>1.Lake View Point</summary>
+            <p>Lake View in Bhopal, also known as Upper Lake or Bhojtal, is a serene freshwater lake offering
+                mesmerizing sunsets, peaceful walks, and recreational boating. Overlooking the city's skyline, it stands
+                as one of Bhopal's most loved natural attractions and a symbol of tranquility and beauty.</p>
+            <summary>Map: </summary>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3666.0348907349735!2d77.37711497532041!3d23.241817379020677!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397c430890ba4849%3A0x4f1eb58019e009cf!2sLake%20View%2C%20Bhopal!5e0!3m2!1sen!2sin!4v1766850170672!5m2!1sen!2sin"
+                width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </details>
+    </div>
+    <div>
+        <details>
+            <summary>2.Van Vihar National Park</summary>
+            <p>Van Vihar National Park and Zoo is one of the most revered National Park and Zoo of Central India and is
+                a shining beacon in the field of conservation. It is an amazing world of winged creatures, free ranging
+                ungulates and captive carnivores in the midst of greenery.
+
+                The park which is more popularly known as just “Van Vihar” is considered as a “must see” destination for
+                tourists visiting Bhopal. The characteristic combination of rich wetland areas, meadows, pools of water
+                at different places, rugged slopes, mixed bamboo vegetation along with grass covered plateau and areas
+                of mixed plantations support the rich floral and faunal diversity in the area.</p>
+            <summary>Map: </summary>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29330.840965584477!2d77.3446899269125!3d23.230161007814484!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397c5d4884b722b5%3A0xa5feafcbfd12da6!2sVan%20Vihar%20National%20Park%20Bhopal!5e0!3m2!1sen!2sin!4v1766850600259!5m2!1sen!2sin"
+                width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </details>
+    </div>
+    <div>
+        <details>
+            <summary>3.Bharat Bhavan</summary>
+            <p>Bharat Bhavan in Bhopal is famous as a multi-art center and museum, a unique hub for promoting India's
+                diverse creative and performing arts, including folk/tribal art (Roopankar), theatre (Rangmandal),
+                poetry (Vagarth), classical/folk music (Anhad), and cinema (Chhavi). Designed by Charles Correa with
+                cascading terraces overlooking a lake, it's known for fostering contemporary artistic expression,
+                housing significant collections, and hosting major cultural festivals and workshops</p>
+            <summary>Map: </summary>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3665.8971133074137!2d77.38988977532058!3d23.246830779017227!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397c42a6897105eb%3A0x795d7fb9864aeee2!2sBharat%20Bhavan%20Bhopal!5e0!3m2!1sen!2sin!4v1766850880447!5m2!1sen!2sin"
+                width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </details>
+    </div>
+    <div>
+        <h3><b>2.Indore Tourism</b></h3>
+        <h2>Places to Visit in Indore: </h2>
+
+    </div>
+    <div>
+        <details>
+            <summary>1.Lal Bagh Palace</summary>
+            <p>Lal Bagh Palace in Indore, built by the Holkar dynasty between the late 19th and early 20th centuries
+                (completed 1926), is a grand Italian Renaissance Revival palace showcasing opulent European styles,
+                featuring Italian marble, Belgian stained glass, and gates modeled after Buckingham Palace, serving as a
+                museum to display the dynasty's luxurious lifestyle and eventually becoming a protected state monument.
+            </p>
+            <summary>Map: </summary>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3680.757906514061!2d75.84451927530424!3d22.700054479401164!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fdaca5739ae1%3A0x4d96f8bd2eb77a91!2sLal%20Bagh%20Palace!5e0!3m2!1sen!2sin!4v1766851197417!5m2!1sen!2sin"
+                width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </details>
+    </div>
+    <div>
+        <details>
+            <summary>2.Kanch Mandir</summary>
+            <p>Kanch Mandir, literally meaning Glass Temple, is a famous Jain temple located in Indore, built by Sir
+                Seth Hukumchand Jain. Its construction began around 1903. Externally, the temple is built in the form of
+                a medieval mansion with canopied balcony and shikhara.</p>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3768644.8015667642!2d70.97106361249999!3d22.71644899999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fda6b608a7f3%3A0xa031bf990e77bcb6!2sKanch%20Mandir!5e0!3m2!1sen!2sin!4v1766851441137!5m2!1sen!2sin"
+                width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </details>
+    </div>
+    <div>
+        <details>
+            <summary>3.Patalpani Waterfall</summary>
+            <p>Patalpani is famous for its breathtaking, 300-foot waterfall near Indore, Madhya Pradesh, especially
+                vibrant in monsoon, popular for picnics, trekking, and a scenic heritage train journey, with its name
+                stemming from the legend that its deep pool reaches the underworld ("Patal"). It's a lush, hilly spot
+                known for stunning landscapes, but caution is advised during heavy rains due to flash flood risks, as
+                noted by past incidents, leading to improved safety measures like bridges. </p>
+            <summary>Map: </summary>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29488.063015627824!2d75.77811747551951!3d22.503887640577105!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962f6d6dd927a6b%3A0xe6eb9c8d85e01d65!2sPatalpani%20Water%20Falls!5e0!3m2!1sen!2sin!4v1766851822958!5m2!1sen!2sin"
+                width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </details>
+        <div>
+            <h3><b>3.Gwalior Tourism</b></h3>
+            <h2>Places to Visit in Gwalior: </h2>
+
+        </div>
+        <div>
+            <details>
+                <summary>1.Gwalior Fort</summary>
+                <p>Standing on a steep mass of sandstone, Gwalior Fort dominates the city and is its most significant
+                    monument. It has been the scene of momentous events, imprisonment, battles and jauhars . A steep
+                    road winds upwards to the fort, flanked by statues of the Jain tirthankaras, carved into the rock
+                    face.
+                </p>
+                <summary>Map: </summary>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3578.9342921273424!2d78.16692077541616!3d26.231324477059935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3976c68ff0a2df73%3A0xebff42167ed98c34!2sGwalior%20Fort!5e0!3m2!1sen!2sin!4v1766852105252!5m2!1sen!2sin"
+                    width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </details>
+        </div>
+        <div>
+            <details>
+                <summar>2.Man Mandir</summary>
+                    <p>Located at the North-east end of the fort, Man mandir palace was built between 1486 and 1516 by
+                        the Tomar ruler, Man Singh Tomar. The palace couldn't survive with time, however the remains of
+                        the palace still showcases the beautiful carvings and designs of that era.
+
+                        The palace has two open courts in between with apartments on two levels. There are underground
+                        prison cells as well, built later by Mughals.</p>
+                    <summary>Map: </summary>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3578.961826245092!2d78.1664538754161!3d26.230429877060452!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3976c700026e65db%3A0x726376234ac0545b!2sMan%20Mandir%20Palace!5e0!3m2!1sen!2sin!4v1766852373129!5m2!1sen!2sin"
+                        width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </details>
+        </div>
+        <div>
+            <details>
+                <summary>3.Sun Temple</summary>
+                <p>It was built in 1988 by the famous industrialist G.D. Birla. The temple is a replica of the famous
+                    Sun Temple of Konark in Orissa and is dedicated to the Sun God. The temple is known for its
+                    exquisite architecture, serene environment, and the beautiful gardens that surround it.
+                </p>
+                <summary>Map: </summary>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3578.7803638480527!2d78.2160548754163!3d26.23632517705677!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3976c146d6155d6b%3A0xa34478e9dc6fc27b!2sSun%20Temple%20Gwalior!5e0!3m2!1sen!2sin!4v1766852582213!5m2!1sen!2sin"
+                    width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </details>
+        </div>
+    </div>
+   
+</body>
+
+</html>
+
+
+
+
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <title>Madhya Pradesh</title> -->
+     <style>
+      table ,th ,td{
+         border: 1px solid black;
+         border-collapse: collapse;
+         border-radius: 10px;
+         border-style:dotted;
+         /* text-align: right; */
+         text-align: center;
+         
+      }
+      th{
+         background-color: yellow;
+      
+      }
+      td{
+         background-color: pink;
+      }
+     </style>
+</head>
+
+<body style="background-color:brown;">
+ <table>
+   <caption> User Data </caption>
+   <tr>
+      <th colspan="2">Name</th>
+      <th>Section</th>
+      <th>City</th>
+      <th>Email</th>
+      <th>collage</th>
+   </tr>
+   <tr>
+      <td>Khushi Patle</td>
+      <td rowspan="2">B</td>
+      <td>Bhopal</td>
+      <td>kp@gmail.com</td>
+      <td>SIRTE</td>
+</tr>
+<tr>
+      <td>Muskan Binjhade</td>
+      <td>C</td>
+      <td>Pahdar</td>
+      <td>mb@gmail.com</td>
+      <td>LNCT</td>
+</tr>
+<tr>
+      <td>Maithli Kodle</td>
+      <td>A</td>
+      <td>Betul</td>
+      <td>mk@gmail.com</td>
+      <td>BSS</td>
+</tr>
+<tr>
+      <td>Jagrati Gurjar</td>
+      <td>D</td>
+      <td>Vidisha</td>
+      <td>jg@gmail.com</td>
+      <td>JNCT</td>
+</tr>
+<tr>
+      <td>Hemant Lodhi</td>
+      <td>E</td>
+      <td>Sehore</td>
+      <td>hl@gmail.com</td>
+      <td>IPER</td>
+</tr>
+
+
+ </table></center>
+   
+</body>
+
+</html>
+
+
+//my website 
+
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <link rel="stylesheet" href="tutorial.css">
+      <title>MyWebPage</title>
+   </head>
+   <body>
+      <div class="container">
+
+         <div class="header">
+            <h2>My WebPage</h2>
+            <p>About The Teach Stack</p>
+         </div>
+      
+         <div class="nav">
+            <div class="nav-item">Home</div>
+            <div class="nav-item">About</div>
+            <div class="nav-item">Contact us</div>
+            <div class="nav-item">Services</div>
+         </div>
+
+         <div class="main">
+               <div class="card">
+                  <h3>HTML</h3>
+                  <p>Structure of Website</p>
+            </div>
+
+             <div class="card">
+                  <h3>CSS</h3>
+                  <p>Styling of Website</p>
+            </div>
+
+             <div class="card">
+                  <h3>JS</h3>
+                  <p>Dynamic Nature of Website</p>
+            </div>
+
+             <div class="card">
+                  <h3>NodeJS</h3>
+                  <p>Runtime Envirnoment</p>
+            </div>
+
+             <div class="card">
+                  <h3>Express</h3>
+                  <p>Server- side Framework</p>
+            </div>
+
+             <div class="card">
+                  <h3>React</h3>
+                  <p>Library of frontend</p>
+            </div>
+
+            <div class="card">
+                  <h3>MongoDB</h3>
+                  <p>NOSQL Db</p>
+            </div>
+
+</div>
+           <div class="Footer">
+            <p>Copyright 2025 Khushi Website</p>
+           </div> 
+             
+<!-- </div> -->
+         
+</body>
+
+styling :
+*{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    min-height: 100vh;
+    display:flex;
+    flex-direction: column;
+}
+
+.header{
+    background-color: #706cb5;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 20px;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    padding: 20px;
+    background-color: rgb(104, 167, 167);
+}
+
+.nav-item{
+    background-color: rgb(194, 27, 194);
+    color:black; 
+    font-weight: bold;  
+    cursor: pointer;
+    font-size: 20px;
+    
+}
+
+.main{
+    background-color: rgb(128, 63, 85);
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    padding:20px;
+    gap: 20px;
+}
+
+.card{
+    background-color:#818db3;
+    color: rgb(16, 67, 53);
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgb(0, 0, 0.1);
+
+}
+
+.Footer{
+    color: #2821b0;
+    text-align: center;
+    background-color: rgb(174, 90, 90);
+    padding: 10px;
+}
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+   <style>
+      body{
+         /* background-image: url("romcom.png");
+         background-repeat: no-repeat;
+         background-position: initial;
+         background-attachment: fixed; */
+         color: aliceblue;
+
+         background: #0d0202 url("romcom.png") ;
+      }
+      p{
+         border: 1px solid blueviolet;
+         border-style: dashed;
+      }
+   </style>
+</head>
+<body>
+   <p>Hey India</p>
+   <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse sequi, repellendus dolor ratione quibusdam, laudantium voluptatum magni ipsa quaerat corporis dolore deleniti nesciunt omnis libero ullam autem non earum sit!</p>
+</body>
+</html>
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+   <style>
+      *{
+          border-radius: 10px;
+         background-image: url("b.jpg") ;
+          
+      }
+      #P1{
+         border: 1px solid rgb(38, 218, 41);
+         border-style: dashed;
+          border-width: thick;
+          margin: 10px 20px 30px 40px ;
+         
+        
+      }
+
+      #P2{
+         border: 1px solid rgb(234, 104, 234);
+         border-style:dotted;
+          border-width: thick;
+      }
+
+      #P3{
+         border: 1px solid rgb(93, 171, 223);
+         border-style:double;
+          border-width: thick;
+      }
+
+      #P4{
+         border: 1px solid rgb(197, 86, 86);
+         border-style:groove;
+          border-width: thick;
+      }
+
+      #P5{
+         border: 1px solid rgb(72, 134, 188);
+         border-style:inset;
+          border-width: thick;
+      }
+   </style>
+</head>
+<body>
+   
+   <p id="P1">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda deserunt corrupti itaque veritatis tenetur sunt molestiae quos nisi repellat quam.
+   </p>
+
+   <p id="P2">
+      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Hic nesciunt voluptate necessitatibus dolorum nulla veritatis repudiandae numquam atque quisquam. Commodi.
+   </p>
+
+   <p id="P3">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam fugit cumque nam sapiente, eum reprehenderit harum. Molestiae perspiciatis quia dolores?
+   </p>
+
+   <p id="P4"> 
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Reiciendis quisquam non quis adipisci autem, iste tempora illo? Dolorem magnam aliquid id velit quia eligendi! Laborum iure nemo facere repudiandae possimus?
+   </p>
+   
+   <p id="P5">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem adipisci rem quisquam unde? Non dolor expedita eos minima quae. Veniam!
+   </p>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
+  <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+</svg>
+
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+   <style>
+      *{
+          border-radius: 10px;
+         background-image: url("b.jpg") ;
+          
+      }
+      #P1{
+         border: 1px solid rgb(38, 218, 41);
+         border-style: dashed;
+          border-width: thick;
+          margin: 10px 20px 30px 40px ;
+         
+        
+      }
+
+      #P2{
+         border: 1px solid rgb(234, 104, 234);
+         border-style:dotted;
+          border-width: thick;
+      }
+
+      #P3{
+         border: 1px solid rgb(93, 171, 223);
+         border-style:double;
+          border-width: thick;
+      }
+
+      #P4{
+         border: 1px solid rgb(197, 86, 86);
+         border-style:groove;
+          border-width: thick;
+      }
+
+      #P5{
+         border: 1px solid rgb(72, 134, 188);
+         border-style:inset;
+          border-width: thick;
+      }
+      i{
+         font-size: 10px;
+      }
+   </style>
+</head>
+<body>
+   
+   <p id="P1">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda deserunt corrupti itaque veritatis tenetur sunt molestiae quos nisi repellat quam.
+   </p>
+
+   <p id="P2">
+      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Hic nesciunt voluptate necessitatibus dolorum nulla veritatis repudiandae numquam atque quisquam. Commodi.
+   </p>
+
+   <p id="P3">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam fugit cumque nam sapiente, eum reprehenderit harum. Molestiae perspiciatis quia dolores?
+   </p>
+
+   <p id="P4"> 
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Reiciendis quisquam non quis adipisci autem, iste tempora illo? Dolorem magnam aliquid id velit quia eligendi! Laborum iure nemo facere repudiandae possimus?
+   </p>
+   
+   <p id="P5">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem adipisci rem quisquam unde? Non dolor expedita eos minima quae. Veniam!
+   </p>
+
+   <i class="bi bi-instagram"></i>
+</body>
+</html>
+
+
+// coding thinker website 
+<!--CODING THINKER LANDING PAGE-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <style>
+       
+        .Header {
+            font-weight: bold;
+            background-color: rgb(85, 85, 227);
+            border-radius: 20px;
+            text-align: center;
+        }
+
+        .Navbar {
+            display: flex;
+            justify-content: space-around;
+            gap: 20px;
+            padding: 20px;
+            background-color: hsl(180, 25%, 55%);
+            border-radius: 20px;
+        }
+
+        .Nav-Item {
+            color: black;
+            /* font-weight: bold; */
+            font-size: 25px;
+
+        }
+
+        .hero {
+            background-color: rgb(212, 36, 95);
+            flex: 1;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            padding: 20px;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #818db3;
+            color: rgb(16, 67, 53);
+            text-align: center;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 0 10px rgb(0, 0, 0.1);
+
+        }
+
+        .container {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="Header">
+            <h1>Coding Thinker Institute</h1>
+        </div>
+
+        <div class="Navbar">
+            <div class="Nav-Item">Home</div>
+            <div class="Nav-Item">Courses</div>
+            <div class="Nav-Item">About Us</div>
+            <div class="Nav-Item">Contact</div>
+        </div>
+
+        <div class="hero">
+            <div class="card">
+                <h3>Python</h3>
+            </div>
+
+            <div class="card">
+                <h3>Web Dev</h3>
+            </div>
+
+            <div class="card">
+                <h3>Java</h3>
+            </div>
+
+            <div class="card">
+                <h3>Data Science</h3>
+            </div>
+
+            <div class="card">
+                <h3>AI</h3>
+            </div>
+        </div>
+
+        <div class="footer section">
+            <center>
+                <p style="background-color: brown; color: azure;">About Us: Coding Thinker is a institute which helps
+                    student's to create a future</p>
+                <p style="background-color: blueviolet; color: azure;">Contact Us: CT123@gmail.com , 5555-0123</p>
+            </center>
+        </div>
+
+</body>
+
+</html>
